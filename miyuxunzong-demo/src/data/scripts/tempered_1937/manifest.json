@@ -10,7 +10,8 @@
                          "conviction":  5,
                          "trust_father":  0,
                          "trust_org":  0,
-                         "worry":  0
+                         "worry":  0,
+                         "trust_hu":  0
                      },
     "initialInventory":  [
 
@@ -40,6 +41,21 @@
                          "id":  "chapter4",
                          "title":  "第四回·暗流试锋·西北征途",
                          "file":  "05_第四回-暗流试锋.json"
+                     },
+                     {
+                         "id":  "chapter5",
+                         "title":  "第二章·扎根·王曲岁月",
+                         "file":  "06_第二章-扎根王曲岁月.json"
+                     },
+                     {
+                         "id":  "chapter6",
+                         "title":  "第三章·暗流·闪击与反闪击",
+                         "file":  "07_第三章-暗流闪击.json"
+                     },
+                     {
+                         "id":  "chapter7",
+                         "title":  "第四章·决战·胜利前夜与撤离",
+                         "file":  "08_第四章-决战撤离.json"
                      }
                  ]
 }

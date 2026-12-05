@@ -5,7 +5,7 @@
     <Transition name="splash-fade">
       <div v-if="showSplash" class="splash-overlay">
         <div class="splash-card">
-          <div class="splash-badge">DEMO</div>
+          <div class="splash-badge">互动叙事</div>
           <h1 class="splash-title">密羽寻踪</h1>
           <p class="splash-subtitle">沉浸式国家安全教育 · 互动叙事体验</p>
 
@@ -26,8 +26,8 @@
           </div>
 
           <div class="splash-disclaimer">
-            <strong>重要提示</strong>
-            <p>当前 <strong>demo</strong> 仅用于功能验证，不包含最终美术内容，<em>不代表游戏最终品质与视觉效果</em>。</p>
+            <strong>题材说明</strong>
+            <p>本作品为历史题材互动叙事，部分场景、人物与地图为艺术化呈现，不作为史实或地理依据。</p>
           </div>
 
           <button class="splash-enter" @click="enterGame">开始体验</button>
@@ -42,7 +42,7 @@
 
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
-import { loadGame } from './engine/SaveManager'
+import { ensureSaveLoaded } from './engine/bootstrap'
 import WatermarkOverlay from './components/WatermarkOverlay.vue'
 
 const showSplash = ref(true)
@@ -51,5 +51,5 @@ function enterGame() {
   showSplash.value = false
 }
 
-onMounted(() => { void loadGame('auto') })
+onMounted(() => { void ensureSaveLoaded() })
 </script>

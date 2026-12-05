@@ -1,0 +1,794 @@
+{
+  "id": "chapter6",
+  "title": "第三章·暗流·闪击与反闪击",
+  "scenes": [
+    {
+      "id": "c6_s1_wanan",
+      "bgLabel": "dongzici",
+      "nodes": [
+        {
+          "id": "c6_s1_intro",
+          "type": "narration",
+          "content": "【1941年1月·西安董子祠】皖南事变的消息传到西安时，天正下着雪。新四军军部遭伏击，叶挺被扣。胡宗南在小雁塔开了一整天的作战会议，出来时脸色铁青。",
+          "nextNodeId": "c6_s1_review"
+        },
+        {
+          "id": "c6_s1_review",
+          "type": "narration",
+          "content": "第二天，他检阅第28师。雪地里，队伍站得笔直。胡宗南走到队前，忽然提高声音：“现在，我们要准备轰轰烈烈动！”\n台下齐声应和。你站在侧后方，把这句话记在心里。",
+          "nextNodeId": "c6_s1_hu"
+        },
+        {
+          "id": "c6_s1_hu",
+          "type": "dialogue",
+          "speaker": "胡宗南",
+          "content": "（检阅结束，回到车里，忽然问你）你懂得我叫这个口号，是什么意思吗？什么叫“我们要准备轰轰烈烈动”？",
+          "nextNodeId": "c6_s1_choice"
+        },
+        {
+          "id": "c6_s1_choice",
+          "type": "choice",
+          "content": "车里只有你们两个人。这句话，可能是考你，也可能是透风——",
+          "choices": [
+            {
+              "text": "是“准备动”，不是“现在就动”——政治上还没出路",
+              "nextNodeId": "c6_s1_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 5
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 8
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "学生以为，是马上就要打过陕北去",
+              "nextNodeId": "c6_s1_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                },
+                {
+                  "stat": "insight",
+                  "change": -2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "学生不敢妄测，请先生明示",
+              "nextNodeId": "c6_s1_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 2
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "先生是要做给重庆看的",
+              "nextNodeId": "c6_s1_d",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6_s1_a",
+          "type": "narration",
+          "content": "你说：“学生看，是‘准备’，不是‘动’。现在打陕北，政治上没有出路；人民的问题不解决，经济、粮食都不够，什么也做不成。先生是要让部队先把架势摆出来。”\n胡宗南沉默了一会儿，忽然笑了：“你倒看得透。”",
+          "nextNodeId": "c6_s1_a_end"
+        },
+        {
+          "id": "c6_s1_a_end",
+          "type": "narration",
+          "content": "【胡宗南没有纠正你——他更认可你的判断力。】\n【获取重要情报：胡宗南暂不进攻延安，但已开始做准备。】\n【情报已通过王石坚报送中央。】",
+          "effects": [
+            {
+              "stat": "trust_org",
+              "change": 4
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "mem_wanan_intel"
+            ]
+          },
+          "nextNodeId": "c6_s2_intro"
+        },
+        {
+          "id": "c6_s1_b",
+          "type": "narration",
+          "content": "你说马上就要打。胡宗南摇了摇头，语气里有一点失望：“打？拿什么打？政治上没有出路，粮食不够，人民的问题没解决——现在还不能动。”\n他靠回椅背，闭了眼。你知道自己答错了，但也听清了真正的答案。",
+          "nextNodeId": "c6_s1_b_end"
+        },
+        {
+          "id": "c6_s1_b_end",
+          "type": "narration",
+          "content": "【你答错了，但从他的纠正里听清了真话。】\n【获取重要情报：胡宗南暂不进攻延安，但已开始做准备。】\n【情报已通过王石坚报送中央。】",
+          "effects": [
+            {
+              "stat": "trust_org",
+              "change": 4
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "mem_wanan_intel"
+            ]
+          },
+          "nextNodeId": "c6_s2_intro"
+        },
+        {
+          "id": "c6_s1_c",
+          "type": "narration",
+          "content": "胡宗南自己讲了起来：现在打陕北不好，政治上还没有出路，不能动；人民问题不解决，经济、粮食不够，什么也不能做；要解决人民的痛苦，又要向人民要粮食，这是很大的矛盾。所以现在不敢动，不能动，只能准备动。\n你一边听，一边把每个字都记住。",
+          "nextNodeId": "c6_s1_c_end"
+        },
+        {
+          "id": "c6_s1_c_end",
+          "type": "narration",
+          "content": "【你什么都没说，却从他嘴里拿到了全部。】\n【获取重要情报：胡宗南暂不进攻延安，但已开始做准备。】\n【情报已通过王石坚报送中央。】",
+          "effects": [
+            {
+              "stat": "trust_org",
+              "change": 4
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "mem_wanan_intel"
+            ]
+          },
+          "nextNodeId": "c6_s2_intro"
+        },
+        {
+          "id": "c6_s1_d",
+          "type": "narration",
+          "content": "你说这是做给重庆看的。胡宗南看了你一眼，没有否认，也没有接话，只让司机开车。\n那天晚上，你在日记本上写了四个字：准备，未动。",
+          "nextNodeId": "c6_s1_d_end"
+        },
+        {
+          "id": "c6_s1_d_end",
+          "type": "narration",
+          "content": "【他没有否认，这本身就是答案。】\n【获取重要情报：胡宗南暂不进攻延安，但已开始做准备。】\n【情报已通过王石坚报送中央。】",
+          "effects": [
+            {
+              "stat": "trust_org",
+              "change": 4
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "mem_wanan_intel"
+            ]
+          },
+          "nextNodeId": "c6_s2_intro"
+        }
+      ]
+    },
+    {
+      "id": "c6_s2_xixiakou",
+      "bgLabel": "qinling_road",
+      "nodes": [
+        {
+          "id": "c6_s2_intro",
+          "type": "narration",
+          "content": "【1941年1月15日】胡宗南驱车数百里，赴河南西峡口密会汤恩伯。你随行。车队穿越秦岭，山路结冰，车轮上绑了铁链。夜里宿在山中一所小学。",
+          "nextNodeId": "c6_s2_night"
+        },
+        {
+          "id": "c6_s2_night",
+          "type": "narration",
+          "content": "寒冬深夜，你在屋外踱步取暖。月色照在雪上，山风像刀子。屋里，胡宗南已经睡下。\n你忽然想到：自己一个清华学生，一个共产党员，一个追求理想的革命青年，置个人生死于不顾，打入敌营，做地下情报工作；可此刻，却在这里给一个国民党高级将领做警卫，给胡宗南当卫士。真是匪夷所思。",
+          "nextNodeId": "c6_s2_choice"
+        },
+        {
+          "id": "c6_s2_choice",
+          "type": "choice",
+          "content": "这一夜，你决定——",
+          "choices": [
+            {
+              "text": "彻夜守在门外，一步不离",
+              "nextNodeId": "c6_s2_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 10
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "和卫士轮换，自己眯两个时辰",
+              "nextNodeId": "c6_s2_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 5
+                }
+              ]
+            },
+            {
+              "text": "进屋避寒，反正有卫士在",
+              "nextNodeId": "c6_s2_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": -2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6_s2_a",
+          "type": "narration",
+          "content": "你在门外站了一夜。天快亮时，脚已经冻得没有知觉。胡宗南推门出来，看见你睫毛上的霜，愣了一下。\n上车后，他把自己的毛毯盖在你腿上，什么也没说。回到西安，一道命令下来：晋升上尉。",
+          "nextNodeId": "c6_s2_end"
+        },
+        {
+          "id": "c6_s2_b",
+          "type": "narration",
+          "content": "你安排卫士分两班，自己守上半夜。下半夜实在撑不住，靠在门框上打了个盹。胡宗南早起时看见，拍了拍你的肩：“年轻人，觉多。”\n回西安后，他还是给你记了一功。",
+          "nextNodeId": "c6_s2_end"
+        },
+        {
+          "id": "c6_s2_c",
+          "type": "narration",
+          "content": "你进了屋，靠着墙坐下。屋里有炭火，暖意一上来，困劲就压不住了。\n第二天胡宗南没有说什么，只是上车时看了你一眼。那一眼不重，你却记了很久。",
+          "nextNodeId": "c6_s2_end"
+        },
+        {
+          "id": "c6_s2_end",
+          "type": "narration",
+          "content": "【胡宗南对你更加信任。】\n【获得状态：胡宗南的“自己人”】\n【你被晋升为上尉。】",
+          "inventoryChanges": {
+            "add": [
+              "status_hu_insider"
+            ]
+          },
+          "nextNodeId": "c6_s3_intro"
+        }
+      ]
+    },
+    {
+      "id": "c6_s3_conference",
+      "bgLabel": "changninggong",
+      "nodes": [
+        {
+          "id": "c6_s3_intro",
+          "type": "narration",
+          "content": "【1942年9月·西安】蒋介石视察西北，在西安召开军事会议。胡宗南因病，命你代他陪侍蒋。地点在常宁宫与王曲第7分校。\n同席的有张治中、贺耀组、李宗仁、蒋鼎文。宋美龄没有到会——她去了新疆，会晤盛世才。",
+          "nextNodeId": "c6_s3_jiang"
+        },
+        {
+          "id": "c6_s3_jiang",
+          "type": "dialogue",
+          "speaker": "蒋介石",
+          "content": "（站在地图前，声音不高，一句一顿）目前的主要任务是建军。裁减大单位，充实小单位。现在，不发动反共战争。军队要自力更生，不能依赖中央补给。\n（他转过身，目光扫过全场）共产党注意战场，国民党的军队，很多人注意赌场。今后谁要是上赌场，我送他上法场。",
+          "nextNodeId": "c6_s3_choice"
+        },
+        {
+          "id": "c6_s3_choice",
+          "type": "choice",
+          "content": "你没有纸笔，只能靠脑子记。哪一句最要紧——",
+          "choices": [
+            {
+              "text": "“现在不发动反共战争”——这是当前底线",
+              "nextNodeId": "c6_s3_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 5
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "建军方针：裁大充实小，自力更生",
+              "nextNodeId": "c6_s3_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "赌场与法场——蒋的治军决心",
+              "nextNodeId": "c6_s3_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 2
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6_s3_a",
+          "type": "narration",
+          "content": "你把“现在不发动反共战争”八个字，在心里翻来覆去地嚼。散会后，你借整理记录的名义，把几条要点按顺序默写下来，当晚通过王石坚送出。",
+          "nextNodeId": "c6_s3_end"
+        },
+        {
+          "id": "c6_s3_b",
+          "type": "narration",
+          "content": "你重点记了建军方针：裁减大单位，充实小单位；军队要自力更生。回到住处，你把要点默写出来，又补了一句自己的判断：蒋在准备长期战。",
+          "nextNodeId": "c6_s3_end"
+        },
+        {
+          "id": "c6_s3_c",
+          "type": "narration",
+          "content": "你记下了“赌场上法场”这句话。后来蒋纬国枪毙赌兵，你才明白，这句话不是说着玩的。",
+          "nextNodeId": "c6_s3_end"
+        },
+        {
+          "id": "c6_s3_end",
+          "type": "narration",
+          "content": "【你凭记忆记录了会议核心内容。】\n【通过王石坚报送延安。】\n【洞察 +5，信念 +3】",
+          "effects": [
+            {
+              "stat": "insight",
+              "change": 5
+            },
+            {
+              "stat": "conviction",
+              "change": 3
+            },
+            {
+              "stat": "trust_org",
+              "change": 4
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "mem_xian_conference"
+            ]
+          },
+          "nextNodeId": "c6_s4_intro"
+        }
+      ]
+    },
+    {
+      "id": "c6_s4_jiangweiguo",
+      "bgLabel": "xian_barracks",
+      "nodes": [
+        {
+          "id": "c6_s4_intro",
+          "type": "narration",
+          "content": "【西安·军营】蒋纬国此时任上尉连长。他查夜时发现四个班长聚赌，按蒋介石的禁令，就地枪毙一人。\n消息传到胡宗南那里，胡宗南把你叫去：“你去看看，怎么收场。”",
+          "nextNodeId": "c6_s4_choice"
+        },
+        {
+          "id": "c6_s4_choice",
+          "type": "choice",
+          "content": "一边是蒋家二公子，一边是军纪与舆情——",
+          "choices": [
+            {
+              "text": "秉公写报告：禁赌令在前，处置有据",
+              "nextNodeId": "c6_s4_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 5
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "替蒋纬国圆场，把事压到最小",
+              "nextNodeId": "c6_s4_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "建议把蒋纬国调离一线，避开风头",
+              "nextNodeId": "c6_s4_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "装作不知道，让胡宗南自己处置",
+              "nextNodeId": "c6_s4_d",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": -3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6_s4_a",
+          "type": "narration",
+          "content": "你在报告里写：禁赌令由委员长亲颁，蒋连长依令行事，程序无亏；惟死者家属须优抚，以免军中物议。\n胡宗南看完，提笔批了两个字：“妥当。”",
+          "nextNodeId": "c6_s4_end"
+        },
+        {
+          "id": "c6_s4_b",
+          "type": "narration",
+          "content": "你把报告写得四平八稳，只说是“夜间巡查处置聚赌，情急从权”。胡宗南看了你一眼，没说什么，把报告压下了。\n蒋纬国后来托人向你道谢。你收下了这份人情，也收下了它带来的风险。",
+          "nextNodeId": "c6_s4_end"
+        },
+        {
+          "id": "c6_s4_c",
+          "type": "narration",
+          "content": "你建议把蒋纬国调到后方补充团，既保全面子，也避开风头。胡宗南采纳了。不久，蒋纬国被调离一线。",
+          "nextNodeId": "c6_s4_end"
+        },
+        {
+          "id": "c6_s4_d",
+          "type": "narration",
+          "content": "你说这事自己不便插手。胡宗南盯了你一会儿，摆摆手让你出去。\n后来事情虽然平息，他却有几天没叫你进办公室。",
+          "nextNodeId": "c6_s4_end"
+        },
+        {
+          "id": "c6_s4_end",
+          "type": "narration",
+          "content": "【蒋纬国枪毙赌兵一事处理完毕。】\n【胡宗南对你的处置能力有了新的判断。】",
+          "nextNodeId": "c6_s5_intro"
+        }
+      ]
+    },
+    {
+      "id": "c6_s5_flash",
+      "bgLabel": "xiaoyanta_hq",
+      "nodes": [
+        {
+          "id": "c6_s5_intro",
+          "type": "narration",
+          "content": "【1943年·西安小雁塔】蒋介石密令胡宗南部署“闪击延安”，企图一举攻占陕甘宁边区。司令部连着几天灯火通明，作战室的门从里面反锁。",
+          "nextNodeId": "c6_s5_plan"
+        },
+        {
+          "id": "c6_s5_plan",
+          "type": "narration",
+          "content": "你借着送要件的机会，看到了那份计划：兵力部署、进攻路线、时间表，一页一页，清清楚楚。\n【你获得了绝密情报：《闪击延安作战计划》。】\n【这是你潜伏生涯最重要的时刻之一。】",
+          "nextNodeId": "c6_s5_choice"
+        },
+        {
+          "id": "c6_s5_choice",
+          "type": "choice",
+          "content": "情报必须在最短时间内送出去。你选择——",
+          "choices": [
+            {
+              "text": "通过王石坚的地下电台，连夜发报",
+              "nextNodeId": "c6_s5_a",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "密写到字典里，交给交通员带出城",
+              "nextNodeId": "c6_s5_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "亲自送出去，不假手他人",
+              "nextNodeId": "c6_s5_c",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 5
+                }
+              ]
+            },
+            {
+              "text": "先压两天，确认计划不是诱饵",
+              "nextNodeId": "c6_s5_d",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": -2
+                },
+                {
+                  "stat": "trust_org",
+                  "change": -3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6_s5_a",
+          "type": "narration",
+          "content": "深夜，你绕了三道巷子，确认身后干净，才进了王石坚的联络点。发报机的真空管亮了半宿。\n三天后，延安收到全部计划。",
+          "nextNodeId": "c6_s5_check"
+        },
+        {
+          "id": "c6_s5_b",
+          "type": "narration",
+          "content": "你把计划缩写成几行字，用密写药水抄在一本旧字典的页边，第二天让交通员以探亲名义带出城。\n交通员走的时候，你在城门口站了很久。",
+          "nextNodeId": "c6_s5_check"
+        },
+        {
+          "id": "c6_s5_c",
+          "type": "narration",
+          "content": "你借口去城外看地形，把情报缝在衣领里，亲自跑了一趟。回来时城门已经戒严，你亮出侍从室的证件，守门的军官立正放行。\n你走进董子祠，后背的汗把衬衫都浸透了。",
+          "nextNodeId": "c6_s5_check"
+        },
+        {
+          "id": "c6_s5_d",
+          "type": "narration",
+          "content": "你压了两天，反复核对兵力数字与后勤准备，确认不是诱饵，才把情报送出。\n情报晚了两天，但一个字都没错。",
+          "nextNodeId": "c6_s5_check"
+        },
+        {
+          "id": "c6_s5_check",
+          "type": "condition",
+          "condition": {
+            "stat": "suspicion",
+            "operator": ">=",
+            "value": 28,
+            "passNodeId": "c6_s5_caught",
+            "failNodeId": "c6_s5_result"
+          }
+        },
+        {
+          "id": "c6_s5_caught",
+          "type": "ending",
+          "endingType": "caught",
+          "failure": true,
+          "endingDescription": "【结局：灯下的影子】\n情报送出的第三天，宪兵封了那条巷子。发报机被起出来的时候，真空管还是温的。\n你被带进一间没有窗的屋子。桌上摆着那份《闪击延安作战计划》的抄件，还有你进出司令部的登记簿。\n1943年的春天来得很晚。你没等到它。"
+        },
+        {
+          "id": "c6_s5_result",
+          "type": "narration",
+          "content": "【中央决策】毛泽东采取“大泄密”策略——公开揭露国民党进攻计划，发动国内外舆论攻势。\n蒋介石被迫下令取消进攻。胡宗南在作战室里摔了杯子：“是谁泄的密？”\n调查持续了很久，没有结果。",
+          "nextNodeId": "c6_s5_result2"
+        },
+        {
+          "id": "c6_s5_result2",
+          "type": "narration",
+          "content": "【任务完成！保卫延安，立下奇功。】\n【信念 +10，组织信任度：最高】\n【当前怀疑值：仍处安全范围。】",
+          "effects": [
+            {
+              "stat": "conviction",
+              "change": 10
+            },
+            {
+              "stat": "trust_org",
+              "change": 10
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "intel_flash_yanan",
+              "status_flash_yanan"
+            ]
+          },
+          "nextNodeId": "c6_s6_intro"
+        }
+      ]
+    },
+    {
+      "id": "c6_s6_suspect",
+      "bgLabel": "dongzici",
+      "nodes": [
+        {
+          "id": "c6_s6_intro",
+          "type": "narration",
+          "content": "几天后，朱德的电报送到。你把电报递给胡宗南。他看了两遍，又让你念了一遍。\n他皱起眉头，说：“这一手，厉害。”然后提出两个问题：“是谁泄的密？这一仗，打不打？”",
+          "nextNodeId": "c6_s6_choice"
+        },
+        {
+          "id": "c6_s6_choice",
+          "type": "choice",
+          "content": "胡宗南的目光落在你脸上。这个问题，你必须接住——",
+          "choices": [
+            {
+              "text": "这是舆论战：把计划摊到桌面上，逼蒋收手",
+              "nextNodeId": "c6_s6_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 5
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": -3
+                }
+              ]
+            },
+            {
+              "text": "建议彻查内部，从机要室查起",
+              "nextNodeId": "c6_s6_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 4
+                }
+              ]
+            },
+            {
+              "text": "沉默，等胡宗南自己拿主意",
+              "nextNodeId": "c6_s6_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": -1
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "把矛头引向军统与中统的内部矛盾",
+              "nextNodeId": "c6_s6_d",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c6_s6_a",
+          "type": "narration",
+          "content": "你说：“朱德把电报公开，不是给先生看的，是给全国、给洋人看的。计划一旦见光，就打不成了。这不是泄密，是阳谋。”\n胡宗南沉默半晌，把电报折起来：“阳谋……说得对。”",
+          "nextNodeId": "c6_s6_end"
+        },
+        {
+          "id": "c6_s6_b",
+          "type": "narration",
+          "content": "你建议从机要室查起。胡宗南点头，当天就换了两个译电员。\n查了半个月，什么也没查出来。但机要室里的空气，从此更紧了。",
+          "nextNodeId": "c6_s6_end"
+        },
+        {
+          "id": "c6_s6_c",
+          "type": "narration",
+          "content": "你没有说话。胡宗南在屋里走了几圈，最后自己停下：“不打了。打下去，政治上更被动。”\n他看了你一眼，似乎想说什么，终究没说。",
+          "nextNodeId": "c6_s6_end"
+        },
+        {
+          "id": "c6_s6_d",
+          "type": "narration",
+          "content": "你提起军统与中统在西北的明争暗斗，说情报未必是从军方漏出去的。胡宗南听着，没有表态，但第二天，调查的方向果然偏了。",
+          "nextNodeId": "c6_s6_end"
+        },
+        {
+          "id": "c6_s6_end",
+          "type": "narration",
+          "content": "【胡宗南最终决定：这一仗不打。】\n【你在他的核心圈里，又站稳了一步。】",
+          "nextNodeId": "c6_s6_promote"
+        },
+        {
+          "id": "c6_s6_promote",
+          "type": "narration",
+          "content": "【1944年·西安小雁塔】闪击延安的风波过去一年，胡宗南把你叫进办公室，桌上摊着一份晋升令。\n“跟着我六年了。”他签下名字，“从今天起，你是中校。”\n你立正敬礼。出门时走廊上的光很白，没有人再问你从哪里来。",
+          "nextNodeId": "c6_s7_settle"
+        }
+      ]
+    },
+    {
+      "id": "c6_s7_settle",
+      "bgLabel": "",
+      "nodes": [
+        {
+          "id": "c6_s7_settle",
+          "type": "narration",
+          "content": "【第三章结算·1941—1945】\n职位：胡宗南机要秘书（已晋升中校）\n胡宗南信任度：{trust_hu}｜组织信任度：{trust_org}\n信念值：{conviction}｜洞察值：{insight}｜怀疑值：{suspicion}\n重要贡献：1943年闪击延安情报\n抗战即将结束，国共关系面临新的变局。",
+          "nextNodeId": "c6_s7_end"
+        },
+        {
+          "id": "c6_s7_end",
+          "type": "ending",
+          "endingType": "chapter_complete",
+          "endingDescription": "【第三章完·暗流】\n你在胡宗南身边，从侍从副官做到机要秘书，从少尉做到中校。\n这五年，你送出的每一份情报，都在改变西北的天平。而胡宗南始终相信，你是他最得力的年轻人。\n1945年8月，日本投降的消息传遍西安。街上鞭炮响成一片，你站在人群里，忽然想起1937年北平的那个夏天。"
+        }
+      ]
+    }
+  ]
+}

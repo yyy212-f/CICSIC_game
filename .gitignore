@@ -1,0 +1,5 @@
+# 项目数据与临时目录
+.workbuddy/
+
+# 历史素材备份（仅供本地回退，不入库）
+miyuxunzong-demo/docs/_legacy/

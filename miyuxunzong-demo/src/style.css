@@ -31,6 +31,12 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .card-status { margin-bottom: auto; color: #a83225; font-size: 12px; }
 .card.active { border-color: #d06a52; background: #f8d9c9; }
 .card.selected { box-shadow: inset 3px 0 #b83a2d, 0 0 0 1px #b83a2d; }
+/* 续作占位：降低视觉权重，避免看起来像坏掉的按钮 */
+.card.planned { cursor: default; border-style: dashed; background: #fbf4ee; }
+.card.planned strong { color: #8a756d; }
+.card.planned small { color: #8b7a73; }
+.card.planned .card-status { color: #7f6b62; }
+.world-note { margin-top: 18px; padding: 12px 14px; border-left: 3px solid #d06a52; background: #fff8f0; color: #765b54; font-size: 13px; line-height: 1.7; }
 .map-page { display: grid; min-height: 100vh; grid-template-rows: auto 1fr; padding: 16px; padding-bottom: 0; background: #1a130d; }
 .map-page .topbar h1 { color: #f4e9dc; }
 .map-grid { display: grid; grid-template-columns: repeat(3, minmax(180px, 1fr)); align-content: center; gap: clamp(16px, 2vw, 28px); max-width: 1180px; width: 100%; margin: auto; }
@@ -38,10 +44,13 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .map-node strong { display: block; margin: 10px 0 4px; font-size: 19px; }
 .map-node small { color: #cfdbcd; }
 .map-node.utility { background: #273029; }
-.map-board { position: relative; width: 100%; min-height: calc(100vh - 80px); margin: 0 auto; overflow: hidden; background: #1a130d url("/assets/backgrounds/map_1.jpg") center/cover no-repeat; border-radius: 6px; box-shadow: 0 0 40px rgba(0,0,0,.5); }
-.map-pin { position: absolute; z-index: 2; display: grid; min-width: 100px; min-height: 0; padding: 0; transform: translate(-50%, -50%); border: 0; background: transparent; color: #f6edc7 !important; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.9); }
+.map-board { display: grid; place-items: center; width: 100%; min-height: calc(100vh - 80px); margin: 0 auto; padding: 8px 0; overflow: hidden; background: #1a130d; border-radius: 6px; }
+/* 关键：舞台固定为底图比例（1029×681），底图 100% 铺满，POI 百分比坐标才能与地标一一对应 */
+.map-stage { position: relative; width: min(100%, calc((100vh - 104px) * 1.5110)); aspect-ratio: 1029 / 681; overflow: hidden; border-radius: 6px; background: #1a130d url("/assets/backgrounds/map_1.jpg") center/100% 100% no-repeat; box-shadow: 0 0 40px rgba(0,0,0,.5); }
+.map-pin { position: absolute; z-index: 2; display: grid; min-width: 100px; min-height: 0; padding: 0; transform: translate(-50%, -18px); border: 0; background: transparent; color: #f6edc7 !important; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.9); }
+.map-pin .pin-place { justify-self: center; margin-top: 3px; padding: 1px 6px; border-radius: 3px; background: rgba(13,22,17,.66); color: #e4cf94; font-size: 10px; font-style: normal; letter-spacing: .5px; }
 .map-pin b { display: grid; place-items: center; width: 36px; height: 36px; margin: auto; border: 2px solid #e4c55d; border-radius: 50%; background: rgba(26, 39, 32, .88); color: #e4c55d; backdrop-filter: blur(2px); box-shadow: 0 2px 8px rgba(0,0,0,.5); }
-.map-pin span { margin-top: 5px; padding: 3px 7px; background: rgba(13,22,17,.72); font-size: 12px; white-space: nowrap; border-radius: 3px; }
+.map-pin span { margin-top: 5px; padding: 3px 7px; background: rgba(13,22,17,.82); font-size: 12px; white-space: nowrap; border-radius: 3px; box-shadow: 0 2px 6px rgba(0,0,0,.45); }
 .map-pin.done b { border-color: #8ad29b; color: #8ad29b; background: rgba(25, 55, 40, .88); }
 .map-pin.locked b { border-color: #6b6b6b; color: #9a9a9a; background: rgba(30, 30, 30, .88); opacity: .75; }
 .map-pin.locked span { color: #9a9a9a; opacity: .8; }
@@ -51,6 +60,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .eagle-marker span { font-size: 11px; color: #f5df76; text-shadow: 0 1px 3px rgba(0,0,0,.9); }
 .legend-eagle { width: 16px; height: 16px; vertical-align: middle; object-fit: contain; margin-right: 2px; }
 .poi-arrival { position: absolute; z-index: 5; top: 50%; left: 50%; display: grid; min-width: 220px; max-width: 280px; gap: 8px; padding: 16px; transform: translate(-50%, -50%); border: 1px solid #d6b95e; background: rgba(18, 27, 22, .94); box-shadow: 0 10px 30px rgba(0,0,0,.35); animation: arrival-in 160ms ease-out; }.poi-arrival span { color: #c4c9bc; font-size: 13px; }.map-legend { position: absolute; right: 16px; bottom: 14px; z-index: 4; display: grid; gap: 3px; color: #ebdda0; font-size: 12px; text-align: right; pointer-events: none; }
+.map-toast { position: absolute; z-index: 6; left: 50%; bottom: 76px; max-width: min(78vw, 420px); padding: 10px 16px; transform: translateX(-50%); border: 1px solid #d6b95e; border-radius: 4px; background: rgba(18, 27, 22, .94); color: #f6edc7; font-size: 13px; line-height: 1.5; text-align: center; box-shadow: 0 8px 24px rgba(0,0,0,.35); pointer-events: none; }
 @keyframes eagle-float { 50% { margin-top: -6px; } }
 @keyframes arrival-in { from { opacity: 0; transform: translate(-50%, -46%); } to { opacity: 1; transform: translate(-50%, -50%); } }
 .narrative { display: grid; min-height: 100vh; grid-template-columns: minmax(0, 1fr) minmax(340px, 34vw); background: #ead1c1; }
@@ -151,7 +161,11 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .inventory-row span { color: #b7b9ad; font-size: 13px; line-height: 1.5; }
 .character-overlay { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 24px; background: rgba(43, 18, 14, .68); backdrop-filter: blur(3px); }
 .character-card { position: relative; display: grid; width: min(92vw, 520px); max-height: min(88vh, 720px); gap: 8px; overflow-y: auto; padding: 20px; border: 1px solid #e0a083; background: #fff8f0; box-shadow: 0 24px 70px rgba(43, 18, 14, .4); }
-.character-card img { width: 100%; max-height: 260px; object-fit: contain; background: #3a2a25; }
+.character-card img { width: auto; max-width: 100%; max-height: 280px; justify-self: center; border: 1px solid #d8b79a; background: transparent; }
+/* 立绘缺失时的占位，避免名片弹层顶部出现空白 */
+.character-portrait-fallback { display: grid; place-items: center; gap: 4px; height: 200px; background: repeating-linear-gradient(135deg, #3a2a25, #3a2a25 10px, #43312b 10px, #43312b 20px); }
+.character-portrait-fallback em { font-style: normal; font-size: 62px; line-height: 1; color: #cb9f7d; }
+.character-portrait-fallback small { color: #d3a884; font-size: 12px; letter-spacing: 2px; }
 .character-close { position: absolute; top: 6px; right: 6px; z-index: 1; min-width: 32px; min-height: 32px; padding: 0; border-color: #e4b5a0; background: rgba(64, 25, 20, .82); color: #fff8f0; font-size: 24px; line-height: 1; }
 .character-card span { color: #a83225; font-size: 13px; }
 .character-card p { margin: 0; color: #5f4038; line-height: 1.6; }
@@ -171,6 +185,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
   .cards { grid-template-columns: repeat(2, minmax(140px, 1fr)); }
   .map-grid { grid-template-columns: repeat(2, minmax(140px, 1fr)); }
   .map-board { min-height: calc(100vh - 120px); }
+  .map-stage { width: min(100%, calc((100vh - 140px) * 1.5110)); }
   .map-page { padding: 12px; padding-bottom: 0; }
   .narrative { grid-template-columns: 1fr; }
   .scene { min-height: 42vh; }
@@ -306,3 +321,14 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .splash-fade-leave-to {
   opacity: 0;
 }
+/* 每日答题：来源标签与多选提交 */
+.quiz-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; font-size: 12px; color: #8a6a5f; }
+.quiz-meta span { padding: 2px 9px; border: 1px solid #e4b5a0; border-radius: 999px; }
+.cinema-page .choice-list button strong { margin-right: 7px; font-weight: 600; }
+.quiz-submit { margin-top: 12px; }
+
+/* 每日答题：来源标签与多选提交 */
+.quiz-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; font-size: 12px; color: #8a6a5f; }
+.quiz-meta span { padding: 2px 9px; border: 1px solid #e4b5a0; border-radius: 999px; }
+.cinema-page .choice-list button strong { margin-right: 7px; font-weight: 600; }
+.quiz-submit { margin-top: 12px; }

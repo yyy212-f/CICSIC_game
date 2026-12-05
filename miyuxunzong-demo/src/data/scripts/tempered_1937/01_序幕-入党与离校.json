@@ -755,7 +755,7 @@
                                      {
                                          "id":  "prologue_ch1_settlement",
                                          "type":  "narration",
-                                         "content":  "第一章阶段结算：离校收拾完毕\n信念值：{conviction}｜洞察值：{insight}｜怀疑值：{suspicion}\n背包道具：{inventory}}\n状态标记：{status_tags}\n风险提示：当前怀疑值{suspicion}；怀疑≥10，后续北平火车站检查难度上升",
+                                         "content":  "第一章阶段结算：离校收拾完毕\n信念值：{conviction}｜洞察值：{insight}｜怀疑值：{suspicion}\n背包道具：{inventory}\n状态标记：{status_tags}\n风险提示：当前怀疑值{suspicion}；怀疑≥10，后续北平火车站检查难度上升",
                                          "nextNodeId":  "prologue_ch2_intro"
                                      }
                                  ]

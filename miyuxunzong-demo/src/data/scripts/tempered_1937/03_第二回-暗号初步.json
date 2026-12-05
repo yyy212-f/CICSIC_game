@@ -218,7 +218,7 @@
                                          "id":  "r2s3_broadcast_dialogue",
                                          "type":  "dialogue",
                                          "speaker":  "播音员",
-                                         "figure":  { "id": "broadcast_voice", "position": "center" },
+                                         
                                          "content":  "（哽咽）国军……撤退……日军入城……",
                                          "nextNodeId":  "r2s3_broadcast_end"
                                      },

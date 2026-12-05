@@ -4,9 +4,12 @@ import firstRound from './scripts/tempered_1937/02_第一回-烽火骤起.json'
 import secondRound from './scripts/tempered_1937/03_第二回-暗号初步.json'
 import thirdRound from './scripts/tempered_1937/04_第三回-报名服务团.json'
 import fourthRound from './scripts/tempered_1937/05_第四回-暗流试锋.json'
+import secondChapter from './scripts/tempered_1937/06_第二章-扎根王曲岁月.json'
+import thirdChapter from './scripts/tempered_1937/07_第三章-暗流闪击.json'
+import fourthChapter from './scripts/tempered_1937/08_第四章-决战撤离.json'
 import type { Node, Script } from '../types'
 
-const chapterFiles = [prologue, firstRound, secondRound, thirdRound, fourthRound]
+const chapterFiles = [prologue, firstRound, secondRound, thirdRound, fourthRound, secondChapter, thirdChapter, fourthChapter]
 export const temperedScript = { ...manifest, chapters: chapterFiles } as Script
 
 export const chapterLabels = temperedScript.chapters.map(chapter => ({
@@ -80,5 +83,13 @@ export const chapterRuntimeItems: Record<string, string[]> = {
     'item_medicine_gold', 'item_medicine_quinine',
     'item_talisman', 'item_safe_pouch',
     'item_wang_address',
+  ],
+  // 抵达凤翔、正式扎根后，旅途消耗品与临时信件不再保留
+  chapter5: [
+    'silver_2', 'silver_5', 'silver_8', 'silver_10',
+    'dryfood_2', 'dryfood_3', 'dryfood_4', 'dryfood_5',
+    'item_medicine_gold', 'item_medicine_quinine',
+    'item_talisman', 'item_safe_pouch', 'item_mother_bag',
+    'item_classmate_letter', 'wuchang_contact_note',
   ],
 }

@@ -32,7 +32,7 @@
                                                              "text":  "没什么，就是读书上课。",
                                                              "effects":  [
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  4
                                                                              },
                                                                              {
@@ -46,7 +46,7 @@
                                                              "text":  "参加过抗日读书会。",
                                                              "effects":  [
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  3
                                                                              },
                                                                              {
@@ -60,7 +60,7 @@
                                                              "text":  "国家快亡了，还能安心读书？",
                                                              "effects":  [
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  -2
                                                                              },
                                                                              {
@@ -78,7 +78,7 @@
                                                              "text":  "沉默",
                                                              "effects":  [
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  -1
                                                                              },
                                                                              {
@@ -233,7 +233,7 @@
                                                                                  "change":  4
                                                                              },
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  -1
                                                                              }
                                                                          ],
@@ -398,7 +398,7 @@
                                                              "text":  "我想去长沙，继续读书。三校南迁了，我不想辍学。",
                                                              "effects":  [
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  3
                                                                              },
                                                                              {
@@ -420,7 +420,7 @@
                                                                                  "change":  4
                                                                              },
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  2
                                                                              }
                                                                          ],
@@ -438,7 +438,7 @@
                                                                                  "change":  3
                                                                              },
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  5
                                                                              }
                                                                          ],
@@ -539,7 +539,7 @@
                                                              "text":  "（坐到母亲身边，帮她理线团）妈，我到了长沙就写信。",
                                                              "effects":  [
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  3
                                                                              },
                                                                              {
@@ -567,7 +567,7 @@
                                                                                  "change":  2
                                                                              },
                                                                              {
-                                                                                 "stat":  "homeTrust",
+                                                                                 "stat":  "trust_father",
                                                                                  "change":  2
                                                                              }
                                                                          ],
@@ -730,7 +730,7 @@
                    },
                    {
                        "id":  "ch11_scene",
-                       "bgLabel":  "scene1_black",
+                       "bgLabel":  "",
                        "nodes":  [
                                      {
                                          "id":  "ch11_settle_start",
@@ -742,9 +742,9 @@
                                          "id":  "ch11_cond_father_10",
                                          "type":  "condition",
                                          "condition":  {
-                                                           "stat":  "homeTrust",
+                                                           "stat":  "trust_father",
                                                            "operator":  "\u003e=",
-                                                           "value":  10,
+                                                           "value":  9,
                                                            "passNodeId":  "ch4_cond_mother_13_f10",
                                                            "failNodeId":  "ch4_cond_father_7"
                                                        }
@@ -884,7 +884,7 @@
                                      {
                                          "id":  "ch4_settle_f10_m0",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值较高，获得银元10块、武昌地方法院空白介绍信。\n母亲：牵挂值0‑4，干粮×2。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值较高，获得银元10块、武昌地方法院空白介绍信。\n母亲：牵挂值0‑3，干粮×2。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -905,9 +905,9 @@
                                          "id":  "ch4_cond_father_7",
                                          "type":  "condition",
                                          "condition":  {
-                                                           "stat":  "homeTrust",
+                                                           "stat":  "trust_father",
                                                            "operator":  "\u003e=",
-                                                           "value":  7,
+                                                           "value":  6,
                                                            "passNodeId":  "ch4_cond_mother_13_f7",
                                                            "failNodeId":  "ch4_cond_father_4"
                                                        }
@@ -959,7 +959,7 @@
                                      {
                                          "id":  "ch4_settle_f7_m13",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值7‑9，银元8块、汉口商会王掌柜地址。\n母亲：牵挂极高，干粮×5，金疮药、奎宁药片、慈母锦囊。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值6‑8，银元8块、汉口商会王掌柜地址。\n母亲：牵挂极高，干粮×5，金疮药、奎宁药片、慈母锦囊。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -982,7 +982,7 @@
                                      {
                                          "id":  "ch4_settle_f7_m10",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值7‑9，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值10‑12，干粮×4，奎宁药片、护身符。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值6‑8，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值10‑12，干粮×4，奎宁药片、护身符。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1004,7 +1004,7 @@
                                      {
                                          "id":  "ch4_settle_f7_m7",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值7‑9，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值7‑9，干粮×3，金疮药、平安扣布囊。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值6‑8，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值7‑9，干粮×3，金疮药、平安扣布囊。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1026,7 +1026,7 @@
                                      {
                                          "id":  "ch4_settle_f7_m4",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值7‑9，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值4‑6，干粮×3，金疮药。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值6‑8，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值4‑6，干粮×3，金疮药。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1047,7 +1047,7 @@
                                      {
                                          "id":  "ch4_settle_f7_m0",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值7‑9，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值0‑4，干粮×2。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值6‑8，银元8块、汉口商会王掌柜地址。\n母亲：牵挂值0‑3，干粮×2。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1068,9 +1068,9 @@
                                          "id":  "ch4_cond_father_4",
                                          "type":  "condition",
                                          "condition":  {
-                                                           "stat":  "homeTrust",
+                                                           "stat":  "trust_father",
                                                            "operator":  "\u003e=",
-                                                           "value":  4,
+                                                           "value":  3,
                                                            "passNodeId":  "ch4_cond_mother_13_f4",
                                                            "failNodeId":  "ch4_cond_father_0"
                                                        }
@@ -1122,7 +1122,7 @@
                                      {
                                          "id":  "ch4_settle_f4_m13",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值4‑6，银元5块、父亲手写平安信。\n母亲：牵挂极高，干粮×5，金疮药、奎宁药片、慈母锦囊。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值3‑5，银元5块、父亲手写平安信。\n母亲：牵挂极高，干粮×5，金疮药、奎宁药片、慈母锦囊。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1145,7 +1145,7 @@
                                      {
                                          "id":  "ch4_settle_f4_m10",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值4‑6，银元5块、父亲手写平安信。\n母亲：牵挂值10‑12，干粮×4，奎宁药片、护身符。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值3‑5，银元5块、父亲手写平安信。\n母亲：牵挂值10‑12，干粮×4，奎宁药片、护身符。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1167,7 +1167,7 @@
                                      {
                                          "id":  "ch4_settle_f4_m7",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值4‑6，银元5块、父亲手写平安信。\n母亲：牵挂值7‑9，干粮×3，金疮药、平安扣布囊。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值3‑5，银元5块、父亲手写平安信。\n母亲：牵挂值7‑9，干粮×3，金疮药、平安扣布囊。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1189,7 +1189,7 @@
                                      {
                                          "id":  "ch4_settle_f4_m4",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值4‑6，银元5块、父亲手写平安信。\n母亲：牵挂值4‑6，干粮×3，金疮药。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值3‑5，银元5块、父亲手写平安信。\n母亲：牵挂值4‑6，干粮×3，金疮药。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1210,7 +1210,7 @@
                                      {
                                          "id":  "ch4_settle_f4_m0",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值4‑6，银元5块、父亲手写平安信。\n母亲：牵挂值0‑4，干粮×2。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值3‑5，银元5块、父亲手写平安信。\n母亲：牵挂值0‑3，干粮×2。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1274,7 +1274,7 @@
                                      {
                                          "id":  "ch4_settle_f0_m13",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值0‑3，银元2块，无特殊文书。\n母亲：牵挂极高，干粮×5，金疮药、奎宁药片、慈母锦囊。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值0‑2，银元2块，无特殊文书。\n母亲：牵挂极高，干粮×5，金疮药、奎宁药片、慈母锦囊。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1296,7 +1296,7 @@
                                      {
                                          "id":  "ch4_settle_f0_m10",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值0‑3，银元2块，无特殊文书。\n母亲：牵挂值10‑12，干粮×4，奎宁药片、护身符。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值0‑2，银元2块，无特殊文书。\n母亲：牵挂值10‑12，干粮×4，奎宁药片、护身符。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1317,7 +1317,7 @@
                                      {
                                          "id":  "ch4_settle_f0_m7",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值0‑3，银元2块，无特殊文书。\n母亲：牵挂值7‑9，干粮×3，金疮药、平安扣布囊。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值0‑2，银元2块，无特殊文书。\n母亲：牵挂值7‑9，干粮×3，金疮药、平安扣布囊。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1338,7 +1338,7 @@
                                      {
                                          "id":  "ch4_settle_f0_m4",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值0‑3，银元2块，无特殊文书。\n母亲：牵挂值4‑6，干粮×3，金疮药。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值0‑2，银元2块，无特殊文书。\n母亲：牵挂值4‑6，干粮×3，金疮药。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",
@@ -1358,7 +1358,7 @@
                                      {
                                          "id":  "ch4_settle_f0_m0",
                                          "type":  "narration",
-                                         "content":  "【离别武昌结算】\n父亲：家信值0‑3，银元2块，无特殊文书。\n母亲：牵挂值0‑4，干粮×2。\n【永久状态解锁：父母的牵挂】",
+                                         "content":  "【离别武昌结算】\n父亲：家信值0‑2，银元2块，无特殊文书。\n母亲：牵挂值0‑3，干粮×2。\n【永久状态解锁：父母的牵挂】",
                                          "effects":  [
                                                          {
                                                              "type":  "setFlag",

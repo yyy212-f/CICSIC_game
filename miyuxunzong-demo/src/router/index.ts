@@ -1,5 +1,6 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import { useGameStore } from '../stores/gameStore'
+import { ensureSaveLoaded } from '../engine/bootstrap'
 import manifest from '../data/scripts/tempered_1937/manifest.json'
 
 // 判断某章节是否已解锁（前面的章节都完成了）
@@ -30,7 +31,9 @@ const routes = [
 const router = createRouter({ history: createWebHashHistory(), routes })
 
 // 关卡解锁守卫：禁止通过 URL 直接访问未完成的章节
-router.beforeEach((to) => {
+router.beforeEach(async (to) => {
+  // 守卫先于 app 挂载执行，必须先等存档就位，否则 completedChapters 为空会误判
+  await ensureSaveLoaded()
   if (to.name !== 'narrative') return true
   const targetChapter = String(to.params.chapterId || '')
   if (!targetChapter) return true
@@ -38,8 +41,7 @@ router.beforeEach((to) => {
     const store = useGameStore()
     const { unlocked, needChapter } = isChapterUnlocked(targetChapter, store.completedChapters)
     if (unlocked) return true
-    alert(`请先完成上一章节：${needChapter || '上一节剧情'}`)
-    return { path: '/map/tempered_1937' }
+    return { path: '/map/tempered_1937', query: { notice: `请先完成上一章节：${needChapter || '上一节剧情'}` } }
   } catch {
     return true
   }

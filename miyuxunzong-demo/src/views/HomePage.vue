@@ -4,7 +4,7 @@
     <section class="home-content">
       <p class="eyebrow">沉浸式国家安全教育</p>
       <h1 class="title">密羽寻踪</h1>
-      <p class="home-copy">从一段隐蔽战线的往事开始，完成你的情报任务。当前版本为横屏 H5 原型。注：仅用于demo验证！</p>
+      <p class="home-copy">从一段隐蔽战线的往事开始，完成你的情报任务。横屏 H5 互动叙事，你的每一次选择都将改变故事走向。</p>
       <div class="actions">
         <button class="primary" @click="enterWorld">{{ hasExistingSave ? '继续旅程' : '开始任务' }}</button>
         <button v-if="hasExistingSave" @click="restart">重新开始</button>

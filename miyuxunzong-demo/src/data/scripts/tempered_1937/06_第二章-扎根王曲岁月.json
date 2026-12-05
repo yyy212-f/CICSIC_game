@@ -1,0 +1,1420 @@
+{
+  "id": "chapter5",
+  "title": "第二章·扎根·王曲岁月",
+  "scenes": [
+    {
+      "id": "c5_s1_fengxiang",
+      "bgLabel": "fengxiang_church",
+      "nodes": [
+        {
+          "id": "c5_s1_open",
+          "type": "narration",
+          "content": "【1938年1月30日·除夕】陕西凤翔，西街天主教堂。黄土高原的冬天，寒风从门缝里钻进来，吹得墙上的煤油灯忽明忽暗。大厅里铺着稻草，几十个团员挤在一起打地铺。窗外偶尔传来零星的鞭炮声——那是当地百姓在过年。",
+          "nextNodeId": "c5_s1_arrive"
+        },
+        {
+          "id": "c5_s1_arrive",
+          "type": "narration",
+          "content": "【到达凤翔。你的身份：湖南青年战地服务团普通团员，秘密党员。】\n【当前怀疑值：{suspicion}｜信念值：{conviction}｜洞察值：{insight}】\n【胡宗南对你的初始印象：良好——那四个圈，还留在他的名册上。】",
+          "effects": [
+            {
+              "stat": "trust_hu",
+              "change": 25
+            }
+          ],
+          "nextNodeId": "c5_s1_li"
+        },
+        {
+          "id": "c5_s1_li",
+          "type": "dialogue",
+          "speaker": "李芳兰",
+          "content": "（拍了两下手，等大厅安静下来）都停一停。从今天起，凤翔就是我们的驻地。上前线不是请客吃饭，谁要是把这里当成避风港，趁早说。",
+          "nextNodeId": "c5_s1_yang"
+        },
+        {
+          "id": "c5_s1_yang",
+          "type": "dialogue",
+          "speaker": "杨尔瑛",
+          "content": "（笑着接话，带一点俄语腔）李团长说得重了。诸位都是热血青年，千里迢迢来到西北，不容易。我只是想多认识认识大家——以后要常打交道的。",
+          "nextNodeId": "c5_s1_mono"
+        },
+        {
+          "id": "c5_s1_mono",
+          "type": "narration",
+          "content": "一个唱红脸，一个唱白脸。你低头理着铺盖，余光扫过：李芳兰在点人数，杨尔瑛手里那本名册，比团里的人头还厚。副团长在门口搬军毯，冻得直哈气。",
+          "nextNodeId": "c5_s1_choice"
+        },
+        {
+          "id": "c5_s1_choice",
+          "type": "choice",
+          "content": "到凤翔的第一夜，你决定——",
+          "choices": [
+            {
+              "text": "主动帮团员铺草铺，先和众人打成一片",
+              "nextNodeId": "c5_s1_a",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "找个角落整理行李，先观察李、杨二人",
+              "nextNodeId": "c5_s1_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "找副团长聊清华旧事，借副团长站稳脚",
+              "nextNodeId": "c5_s1_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 5
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "早早躺下，少说少错",
+              "nextNodeId": "c5_s1_d",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": -1
+                },
+                {
+                  "stat": "conviction",
+                  "change": -1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s1_a",
+          "type": "dialogue",
+          "speaker": "副团长",
+          "content": "（抱着一摞军毯，见你伸手来接，愣了一下）清华来的？……行，手脚挺利索。稻草不够，两个人合一条毯子，别冻着。",
+          "nextNodeId": "c5_s2_intro"
+        },
+        {
+          "id": "c5_s1_b",
+          "type": "narration",
+          "content": "你蹲在墙角，把皮箱横过来当桌子。杨尔瑛每点一个名字，就在册子上画一笔；李芳兰站在他侧后方，目光在几个团员脸上来回停。你把这两张脸记在心里。",
+          "nextNodeId": "c5_s2_intro"
+        },
+        {
+          "id": "c5_s1_c",
+          "type": "dialogue",
+          "speaker": "副团长",
+          "content": "（把军毯往你怀里一塞，压低声音）清华的？那咱们算半个同窗。我跟你交个底——杨指导员那本册子，别让他写得太满。",
+          "nextNodeId": "c5_s2_intro"
+        },
+        {
+          "id": "c5_s1_d",
+          "type": "narration",
+          "content": "你裹紧毯子，背对着灯火躺下。身后的说笑声、脚步声、杨尔瑛翻册子的沙沙声，一直响到很晚。你闭着眼，把每一句都听完了。",
+          "nextNodeId": "c5_s2_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s2_stage",
+      "bgLabel": "liulin_stage",
+      "nodes": [
+        {
+          "id": "c5_s2_intro",
+          "type": "narration",
+          "content": "【柳林镇戏台】服务团在当地组织抗日宣传演出。你在武汉编的歌剧《复仇》被选为主打节目。台下坐满了士兵和百姓，前排的兵抱着枪，后排的百姓揣着手，风把幕布吹得鼓起来。",
+          "nextNodeId": "c5_s2_play"
+        },
+        {
+          "id": "c5_s2_play",
+          "type": "narration",
+          "content": "你扮演被日军凌辱的村民之子。演到日本兵举枪逼向老妇那一段，台下忽然有人站起来，枪口一抬——",
+          "nextNodeId": "c5_s2_gun"
+        },
+        {
+          "id": "c5_s2_gun",
+          "type": "narration",
+          "content": "“砰！”\n子弹从你耳边擦过，钉进身后的幕布。台下炸了锅，女人尖叫，孩子哭，几个兵扑上去把开枪的人按倒。那士兵还在挣，红着眼吼：“他杀我娘！他杀我娘！”",
+          "nextNodeId": "c5_s2_choice"
+        },
+        {
+          "id": "c5_s2_choice",
+          "type": "choice",
+          "content": "台上台下乱成一团，你站在聚光灯里，下一步——",
+          "choices": [
+            {
+              "text": "继续演下去，借角色喊出“中国人不打中国人”",
+              "nextNodeId": "c5_s2_a",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 4
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 8
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "跳下台，先安抚那个开枪的士兵",
+              "nextNodeId": "c5_s2_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "退到幕布后，等军警处理",
+              "nextNodeId": "c5_s2_c",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": 3
+                },
+                {
+                  "stat": "conviction",
+                  "change": -1
+                }
+              ]
+            },
+            {
+              "text": "借这个场面，直接向台下演讲",
+              "nextNodeId": "c5_s2_d",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 4
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s2_a",
+          "type": "narration",
+          "content": "你没有下台。你转身面对台下，用戏里的嗓子喊：“他杀你娘，我杀你爹——可你我都是中国人！枪口该朝谁，你比我清楚！”\n台下静了一瞬。那个被按住的士兵慢慢松了手，蹲在地上，抱着头哭起来。",
+          "nextNodeId": "c5_s2_a_end"
+        },
+        {
+          "id": "c5_s2_a_end",
+          "type": "narration",
+          "content": "演出结束后，李芳兰在后台看了你很久，什么也没说。杨尔瑛在册子上写了两笔，又划掉一笔。当晚，胡宗南的随从送来一句话：“戏演得不错。”",
+          "nextNodeId": "c5_s3_intro"
+        },
+        {
+          "id": "c5_s2_b",
+          "type": "narration",
+          "content": "你跳下台，拨开人群，蹲到那士兵面前。他的手还在抖，枪已被缴了。你说：“你娘要是看见你打自己人，得骂你。”他抬起头，眼泪混着土，糊了一脸。",
+          "nextNodeId": "c5_s3_intro"
+        },
+        {
+          "id": "c5_s2_c",
+          "type": "narration",
+          "content": "你退到幕布后，听见军警的哨子、团员的劝解、百姓的议论。有人问：“台上那个呢？”你听见李芳兰说：“吓着了，先让他缓缓。”",
+          "nextNodeId": "c5_s3_intro"
+        },
+        {
+          "id": "c5_s2_d",
+          "type": "narration",
+          "content": "你站在台口，把戏服一脱，就着刚才的枪声讲起来。台下有人叫好，也有人皱眉。杨尔瑛在侧幕里记了整整一页。",
+          "nextNodeId": "c5_s3_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s3_speech",
+      "bgLabel": "fengxiang_school",
+      "nodes": [
+        {
+          "id": "c5_s3_intro",
+          "type": "narration",
+          "content": "【1938年春·凤翔师范】杨尔瑛找到你，把一张聘书似的纸条拍在你手里。",
+          "nextNodeId": "c5_s3_yang"
+        },
+        {
+          "id": "c5_s3_yang",
+          "type": "dialogue",
+          "speaker": "杨尔瑛",
+          "content": "凤翔师范请我们去演讲。李团长和副团长都去，你也准备一篇。题目就叫《三民主义与抗战》。两天时间，够不够？",
+          "nextNodeId": "c5_s3_choice"
+        },
+        {
+          "id": "c5_s3_choice",
+          "type": "choice",
+          "content": "两天时间，你得决定这篇演讲的重心——",
+          "choices": [
+            {
+              "text": "讲民族主义：抗日就是民族自决",
+              "nextNodeId": "c5_s3_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 8
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "讲民权：抗战需要把民众组织起来",
+              "nextNodeId": "c5_s3_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "讲民生：百姓吃饱饭才有力气抗战",
+              "nextNodeId": "c5_s3_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 2
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                }
+              ]
+            },
+            {
+              "text": "照本宣科，背一遍总理遗嘱最稳妥",
+              "nextNodeId": "c5_s3_d",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                },
+                {
+                  "stat": "insight",
+                  "change": -1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s3_a",
+          "type": "narration",
+          "content": "你从“驱逐鞑虏，恢复中华”讲起，一路讲到眼前的抗战。台下学生听得眼睛发亮，散场后围着你问北平的事。杨尔瑛在台下没鼓掌，只在册子上写了“可用”两个字。",
+          "nextNodeId": "c5_s3_a_end"
+        },
+        {
+          "id": "c5_s3_a_end",
+          "type": "narration",
+          "content": "回驻地的路上，李芳兰忽然说：“你讲得比洪副团长好。”她顿了顿，又补一句，“好得让我有点意外。”",
+          "nextNodeId": "c5_s4_intro"
+        },
+        {
+          "id": "c5_s3_b",
+          "type": "narration",
+          "content": "你讲民众动员，讲保甲、讲互助、讲把散沙拧成绳。台下掌声很热，杨尔瑛的笔却停了一下。散场后他笑着问：“这些，是你在清华学的？”",
+          "nextNodeId": "c5_s4_intro"
+        },
+        {
+          "id": "c5_s3_c",
+          "type": "narration",
+          "content": "你讲陕西的旱、讲粮价、讲前线士兵的草鞋。没有口号，台下却有人抹眼睛。李芳兰在散场时说：“你倒像个做地方工作的。”",
+          "nextNodeId": "c5_s4_intro"
+        },
+        {
+          "id": "c5_s3_d",
+          "type": "narration",
+          "content": "你把总理遗嘱一字不差地背完，台下礼节性地鼓掌。杨尔瑛合上册子，笑意淡了些：“稳是稳，就是太稳了。”",
+          "nextNodeId": "c5_s4_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s4_chi",
+      "bgLabel": "fengxiang_church",
+      "nodes": [
+        {
+          "id": "c5_s4_intro",
+          "type": "narration",
+          "content": "【1938年5月】胡宗南到凤翔，分别找服务团成员谈话。对许焕国说，你将来到西安，做政治训练。对池际尚说：“你很好，希望你做川岛芳子。”——这是要安排她当军统特务。",
+          "nextNodeId": "c5_s4_chi"
+        },
+        {
+          "id": "c5_s4_chi",
+          "type": "dialogue",
+          "speaker": "池际尚",
+          "content": "（推门进来，脸色发白，手一直绞着衣角）他让我去当特务……川岛芳子，你听见了吧？我该怎么办？",
+          "nextNodeId": "c5_s4_choice"
+        },
+        {
+          "id": "c5_s4_choice",
+          "type": "choice",
+          "content": "你、池际尚、许焕国是服务团里的三人小组。此刻，你得拿主意——",
+          "choices": [
+            {
+              "text": "劝她接受，借军统身份反过来为组织做事",
+              "nextNodeId": "c5_s4_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "让她以学业为由拒绝，你替她向胡宗南周旋",
+              "nextNodeId": "c5_s4_b",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "让许焕国立即把情况上报组织",
+              "nextNodeId": "c5_s4_c",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "这是她自己的路，你不插手",
+              "nextNodeId": "c5_s4_d",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": -3
+                },
+                {
+                  "stat": "trust_org",
+                  "change": -2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s4_a",
+          "type": "narration",
+          "content": "你把利害一条条摆给她听：进去，不等于变节；留在外面，反而什么都看不见。池际尚听完，沉默很久，最后点了点头。她的手还在抖，但眼神定下来了。",
+          "nextNodeId": "c5_s4_hu"
+        },
+        {
+          "id": "c5_s4_b",
+          "type": "narration",
+          "content": "你让她先别答应，只说想继续读书。第二天你找胡宗南，说池际尚性子太直，做情报容易坏事，不如留在服务团做救护。胡宗南看了你一会儿，笑了一声：“你倒会替人打算。”",
+          "nextNodeId": "c5_s4_hu"
+        },
+        {
+          "id": "c5_s4_c",
+          "type": "narration",
+          "content": "许焕国连夜出城。三天后带回一句话：组织让她自己判断，不要硬顶，也不要真替军统卖命。池际尚把这句话抄在纸上，烧了。",
+          "nextNodeId": "c5_s4_hu"
+        },
+        {
+          "id": "c5_s4_d",
+          "type": "narration",
+          "content": "你说这是她自己的事。池际尚看着你，眼里的光一点点暗下去，最后什么也没再说。门关上时，你听见她在走廊里站了很久。",
+          "nextNodeId": "c5_s4_hu"
+        },
+        {
+          "id": "c5_s4_hu",
+          "type": "dialogue",
+          "speaker": "胡宗南",
+          "content": "（把一份表格推到你面前，手指在“中央军校第15期”几个字上敲了敲）服务团留不住你。去王曲，进军校。出来以后，到我身边来。",
+          "nextNodeId": "c5_s5_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s5_wangqu",
+      "bgLabel": "wangqu_academy",
+      "nodes": [
+        {
+          "id": "c5_s5_intro",
+          "type": "narration",
+          "content": "【1938年5月·王曲镇】西安南郊，青龙岭。胡宗南亲自送你到中央军校第7分校报到。你成为第15期甲级生，学制一年，毕业后授予少尉军衔。",
+          "nextNodeId": "c5_s5_daily"
+        },
+        {
+          "id": "c5_s5_daily",
+          "type": "narration",
+          "content": "窑洞，十六个人睡一个大炕。稀粥配杠子馍，偶尔打一次牙祭。白天是术科训练、野外战斗教练、构筑掩体；晚上是军事课、政治课。旧呢子军服、翻毛皮鞋、麻鞋、黑布鞋，灰军毯背包里塞着水壶、干粮袋、十字镐、圆铲、子弹袋和一支汉阳造。",
+          "nextNodeId": "c5_s5_choice"
+        },
+        {
+          "id": "c5_s5_choice",
+          "type": "choice",
+          "content": "一年军校，你打算怎么过——",
+          "choices": [
+            {
+              "text": "术科拼命练，成绩拔尖，让胡宗南脸上有光",
+              "nextNodeId": "c5_s5_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 8
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "多和同学结交，把关系网铺到各期各队",
+              "nextNodeId": "c5_s5_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 4
+                }
+              ]
+            },
+            {
+              "text": "保持低调，不争先也不落后",
+              "nextNodeId": "c5_s5_c",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": -3
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s5_a",
+          "type": "narration",
+          "content": "野外教练，你背着全副装备第一个冲上山头；射击考核，你把汉阳造拆了装、装了拆，蒙着眼也能摸对零件。教官在队前念你的名字，念了两遍。",
+          "nextNodeId": "c5_s6_intro"
+        },
+        {
+          "id": "c5_s5_b",
+          "type": "narration",
+          "content": "你把同队、邻队、甚至教官的脾气都摸了一遍。谁爱喝两口，谁家里有难处，谁跟上面有门路，你心里有一本账。这本账，后来救过你不止一次。",
+          "nextNodeId": "c5_s6_intro"
+        },
+        {
+          "id": "c5_s5_c",
+          "type": "narration",
+          "content": "你不抢第一，也不掉队尾。出操站在中间，吃饭坐在角落，考核成绩不上不下。教官提起你，只说一句“还稳当”。这正是你要的。",
+          "nextNodeId": "c5_s6_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s6_sister",
+      "bgLabel": "wangqu_office",
+      "nodes": [
+        {
+          "id": "c5_s6_intro",
+          "type": "narration",
+          "content": "【1938年10月·王曲】中队长张希贤把你叫到队部。他关上门，从抽屉里取出一封信，放在桌上，没有立刻推给你。",
+          "nextNodeId": "c5_s6_zhang"
+        },
+        {
+          "id": "c5_s6_zhang",
+          "type": "dialogue",
+          "speaker": "张希贤",
+          "content": "（少校，黄埔8期，平时待你不错。此刻声音压得很低）你姐姐来信了。信被办公厅第2科截获——她要去延安，经西安。上面准备抓人。",
+          "nextNodeId": "c5_s6_letter"
+        },
+        {
+          "id": "c5_s6_letter",
+          "type": "narration",
+          "content": "你接过信。姐姐的字，一笔一画，还是小时候教你写字的样子。信封上的寄信地址是“西安七贤庄7号”——八路军驻西安办事处。\n张希贤看着你：“这信，我本可以不上交。可第2科已经知道了。你打算怎么办？”",
+          "nextNodeId": "c5_s6_choice"
+        },
+        {
+          "id": "c5_s6_choice",
+          "type": "choice",
+          "content": "姐姐的命，和你的身份，摆在同一张桌上——",
+          "choices": [
+            {
+              "text": "去七贤庄劝姐姐留下，再主动向胡宗南汇报",
+              "nextNodeId": "c5_s6_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 15
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": -2
+                }
+              ]
+            },
+            {
+              "text": "暗中帮姐姐转道走，这件事瞒下来",
+              "nextNodeId": "c5_s6_b",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 8
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "把姐姐交给胡宗南，用这件事表忠心",
+              "nextNodeId": "c5_s6_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 8
+                },
+                {
+                  "stat": "conviction",
+                  "change": -6
+                },
+                {
+                  "stat": "worry",
+                  "change": 5
+                }
+              ]
+            },
+            {
+              "text": "先找吴德峰，请组织出面把姐姐接走",
+              "nextNodeId": "c5_s6_d",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 5
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s6_a",
+          "type": "narration",
+          "content": "你在七贤庄见到姐姐。她瘦了，眼睛还是亮的。你劝了整整一夜，从母亲的眼泪讲到西安城里的特务。天亮时，她终于点头。\n你回到王曲，径直去见胡宗南，把信放在他桌上：“我姐姐不懂事，我已经劝住了。请先生处置。”胡宗南看了你很久，提起笔，下手令让姐姐到战干4团受训。",
+          "nextNodeId": "c5_s6_after"
+        },
+        {
+          "id": "c5_s6_b",
+          "type": "narration",
+          "content": "你托人给姐姐送去路费和一张假通行证，让她绕道韩城北上。姐姐走的那天，你在操场上练了一下午刺杀，手心全是汗。\n第2科查了半个月，没查到你头上。但杨尔瑛的名册上，你的名字旁边多了一个问号。",
+          "nextNodeId": "c5_s6_check"
+        },
+        {
+          "id": "c5_s6_c",
+          "type": "narration",
+          "content": "你把姐姐的行程原原本本报告给胡宗南。胡宗南满意地点头，当场下令把人截下。姐姐被带走时回头看了你一眼，那一眼你记了很多年。\n胡宗南拍着你的肩说：“大义灭亲，难得。”",
+          "nextNodeId": "c5_s6_after"
+        },
+        {
+          "id": "c5_s6_d",
+          "type": "narration",
+          "content": "你连夜把信送到联络点。三天后，姐姐在西安城外被一辆马车接走，从此没有消息。\n你回到王曲，张希贤只问了一句：“走了？”你点头。他把那封信的底稿扔进炉子，再没提过。",
+          "nextNodeId": "c5_s6_check"
+        },
+        {
+          "id": "c5_s6_check",
+          "type": "condition",
+          "condition": {
+            "stat": "suspicion",
+            "operator": ">=",
+            "value": 30,
+            "passNodeId": "c5_s6_caught",
+            "failNodeId": "c5_s6_after"
+          }
+        },
+        {
+          "id": "c5_s6_caught",
+          "type": "ending",
+          "endingType": "caught",
+          "failure": true,
+          "endingDescription": "【结局：信笺上的破绽】\n第2科顺着姐姐的行程，查到了你托人办的通行证。杨尔瑛把材料整理成册，送到胡宗南案头。\n胡宗南没有立刻抓你。他只是把你调离了机要岗位，放到补充团去做文书。三个月后，你在一次“例行清查”中被带走。\n你想过很多种暴露的方式，没想到是从一封家书开始。"
+        },
+        {
+          "id": "c5_s6_after",
+          "type": "narration",
+          "content": "【危机暂解】姐姐的事压了下去。胡宗南对你的态度，比从前更近了一层；张希贤再见到你时，会主动递一支烟。\n但你知道，这件事没有真正过去。它只是沉到了水底。",
+          "nextNodeId": "c5_s7_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s7_graduation",
+      "bgLabel": "hexi_parade",
+      "nodes": [
+        {
+          "id": "c5_s7_intro",
+          "type": "narration",
+          "content": "【1939年3月·河西大操场】第7分校毕业典礼。来宾有程潜、蒋鼎文、谷正鼎等。操场上队列整齐，风把旗子吹得猎猎响。",
+          "nextNodeId": "c5_s7_hu"
+        },
+        {
+          "id": "c5_s7_hu",
+          "type": "dialogue",
+          "speaker": "胡宗南",
+          "content": "（把你叫到一边）今天你代表毕业生致词。不要讲稿，自己讲。讲砸了，丢的是我的脸。",
+          "nextNodeId": "c5_s7_choice"
+        },
+        {
+          "id": "c5_s7_choice",
+          "type": "choice",
+          "content": "你走上讲台，台下上千双眼睛看着——",
+          "choices": [
+            {
+              "text": "慷慨激昂：终南山下，湘子河边，今天离开操场，明天进入战场",
+              "nextNodeId": "c5_s7_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 10
+                },
+                {
+                  "stat": "conviction",
+                  "change": 4
+                }
+              ]
+            },
+            {
+              "text": "朴实些：把操场上学到的本事，原样带到战场上去",
+              "nextNodeId": "c5_s7_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 7
+                },
+                {
+                  "stat": "insight",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "背一遍准备好的稿子，四平八稳不出错",
+              "nextNodeId": "c5_s7_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s7_a",
+          "type": "narration",
+          "content": "你走到台前，没有稿子，开口就是：“终南山下，湘子河边，今天我们离开操场，明天将进入战场！”\n台下先是静，随后掌声像潮水一样涌起来。你收尾时加了一句：“遥祝我们的校长，身体健康！”胡宗南坐在台上，笑容压都压不住。",
+          "nextNodeId": "c5_s7_appoint"
+        },
+        {
+          "id": "c5_s7_b",
+          "type": "narration",
+          "content": "你讲操场的土、讲枪膛里的灰、讲夜里站岗冻僵的脚。没有一句大话，台下的兵却听得直点头。胡宗南没笑，只在散场时说了句：“像个带兵的。”",
+          "nextNodeId": "c5_s7_appoint"
+        },
+        {
+          "id": "c5_s7_c",
+          "type": "narration",
+          "content": "你把稿子背得一字不差，该停顿的地方停顿，该抬手的地方抬手。台下掌声整齐而礼貌。胡宗南鼓了两下掌，转头跟旁边的程潜说了句什么。",
+          "nextNodeId": "c5_s7_appoint"
+        },
+        {
+          "id": "c5_s7_appoint",
+          "type": "narration",
+          "content": "典礼结束，胡宗南对政治部的人说：“今天，洪同讲得太好了！”\n一周后，任命下来：侍从副官兼机要秘书。你搬出了王曲的窑洞。",
+          "nextNodeId": "c5_s8_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s8_mishu",
+      "bgLabel": "xiaoyanta_hq",
+      "nodes": [
+        {
+          "id": "c5_s8_intro",
+          "type": "narration",
+          "content": "【1939年4月·西安】胡宗南的办公地点分三处：城外小雁塔的司令部，城内东仓门1号的对外接待处，下马陵的董子祠——办公与住所。\n你的日常，是接电话、登记要件、安排日程、陪同出行，有时起草讲话稿和电文。",
+          "nextNodeId": "c5_s8_mono"
+        },
+        {
+          "id": "c5_s8_mono",
+          "type": "narration",
+          "content": "【你进入胡宗南核心圈，可接触大量军政机密。】\n【但必须极度谨慎——特务刘大军已开始留意你。】\n【组织尚未派专人联系，你处于“独立决定问题”的状态。】",
+          "nextNodeId": "c5_s8_choice"
+        },
+        {
+          "id": "c5_s8_choice",
+          "type": "choice",
+          "content": "刘大军的目光，像一根扎在背上的针。你决定——",
+          "choices": [
+            {
+              "text": "主动示好，逢年过节送点土产，把他喂熟",
+              "nextNodeId": "c5_s8_a",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": -4
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "保持距离，公事公办，不给他抓把柄",
+              "nextNodeId": "c5_s8_b",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": -1
+                },
+                {
+                  "stat": "insight",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "故意露个小破绽，引他去查错方向",
+              "nextNodeId": "c5_s8_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s8_a",
+          "type": "narration",
+          "content": "你托人从凤翔捎来两斤腊羊肉，说是家乡口味，给刘科长尝尝。刘大军收了，嘴上说“客气”，此后在你门口转悠的次数，倒真少了。",
+          "nextNodeId": "c5_s9_intro"
+        },
+        {
+          "id": "c5_s8_b",
+          "type": "narration",
+          "content": "你从不主动找他，见面点头，公事说完就走。刘大军盯了几个月，没抓到实在的东西，渐渐把注意力挪到别处。",
+          "nextNodeId": "c5_s9_intro"
+        },
+        {
+          "id": "c5_s8_c",
+          "type": "narration",
+          "content": "你故意让一份无关紧要的旧电文“忘”在桌上，又托人放出风声，说机要室有人手脚不干净。刘大军带人查了半个月，查到另一个倒霉的译电员头上。你站在旁边，还替他递了杯茶。",
+          "nextNodeId": "c5_s9_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s9_wu",
+      "bgLabel": "xian_alley_rain",
+      "nodes": [
+        {
+          "id": "c5_s9_intro",
+          "type": "narration",
+          "content": "【1940年·西安东仓门附近】夜里有人敲门，三短一长。你开门，一个穿灰布长衫的中年人站在檐下，雨水顺着帽檐往下滴。他化名“吴铁铮”——你知道，他叫吴德峰。",
+          "nextNodeId": "c5_s9_wu"
+        },
+        {
+          "id": "c5_s9_wu",
+          "type": "dialogue",
+          "speaker": "吴德峰",
+          "content": "（进屋后没有坐，先看了看窗外）中央分析，国民党投降的可能，已经成为最大危险。你在这里的任务，一是帮助胡宗南向好的一边走，二是——保护他。",
+          "nextNodeId": "c5_s9_player"
+        },
+        {
+          "id": "c5_s9_player",
+          "type": "dialogue",
+          "speaker": "你",
+          "content": "（一怔）保护他？如果是他派人杀了宣侠父呢？",
+          "nextNodeId": "c5_s9_wu2"
+        },
+        {
+          "id": "c5_s9_wu2",
+          "type": "dialogue",
+          "speaker": "吴德峰",
+          "content": "（看着你，声音不高，却一个字一个字往下砸）共产党不搞暗杀。你不但不能害胡宗南，还要保护他。这是中央的指示。",
+          "nextNodeId": "c5_s9_choice"
+        },
+        {
+          "id": "c5_s9_choice",
+          "type": "choice",
+          "content": "窗外的雨声很密。你沉默了很久——",
+          "choices": [
+            {
+              "text": "接受：保护他，就是保护抗日大局",
+              "nextNodeId": "c5_s9_a",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 6
+                },
+                {
+                  "stat": "conviction",
+                  "change": 4
+                }
+              ]
+            },
+            {
+              "text": "追问：如果他真要进攻延安呢？",
+              "nextNodeId": "c5_s9_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "沉默，心里那道坎过不去",
+              "nextNodeId": "c5_s9_c",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": -2
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s9_a",
+          "type": "narration",
+          "content": "你点头：“我明白了。保护他，就是让西北这盘棋不至于先乱。”\n吴德峰看了你一会儿，伸手在你肩上按了按：“记住这句话。以后有很多个夜晚，你会靠它撑过去。”",
+          "nextNodeId": "c5_s9_a_end"
+        },
+        {
+          "id": "c5_s9_a_end",
+          "type": "narration",
+          "content": "【获得重要指示：保护胡宗南，维护抗日大局。】\n【任务层级提升：从“观察”升级为“影响”。】\n【组织联系恢复：吴德峰、王石坚线。】",
+          "inventoryChanges": {
+            "add": [
+              "mem_protect_hu",
+              "status_org_restored"
+            ]
+          },
+          "nextNodeId": "c5_s10_intro"
+        },
+        {
+          "id": "c5_s9_b",
+          "type": "narration",
+          "content": "“如果他真要进攻延安呢？”你问。\n吴德峰沉默片刻：“那你就把消息送出来。保护他，不等于替他把刀磨快。这两件事，你得分得清。”",
+          "nextNodeId": "c5_s9_b_end"
+        },
+        {
+          "id": "c5_s9_b_end",
+          "type": "narration",
+          "content": "【获得重要指示：保护胡宗南，维护抗日大局。】\n【组织联系恢复：吴德峰、王石坚线。】",
+          "inventoryChanges": {
+            "add": [
+              "mem_protect_hu",
+              "status_org_restored"
+            ]
+          },
+          "nextNodeId": "c5_s10_intro"
+        },
+        {
+          "id": "c5_s9_c",
+          "type": "narration",
+          "content": "你没有说话。吴德峰也没有逼你，只把一杯凉茶推到你面前。临走时他说：“想不通，就先照着做。很多事，是做通了才想通的。”",
+          "nextNodeId": "c5_s9_c_end"
+        },
+        {
+          "id": "c5_s9_c_end",
+          "type": "narration",
+          "content": "【组织联系恢复：吴德峰、王石坚线。】",
+          "inventoryChanges": {
+            "add": [
+              "status_org_restored"
+            ]
+          },
+          "nextNodeId": "c5_s10_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s10_blackletter",
+      "bgLabel": "xiaoyanta_hq",
+      "nodes": [
+        {
+          "id": "c5_s10_intro",
+          "type": "narration",
+          "content": "【1940年·西安】有人用报纸铅字拼了一封匿名信，寄给汪震，信上只有一句话：“洪同是共产党潜伏人员。”\n第34集团军2科科长刘庆曾把信拿给你看的时候，脸上带着一种说不清的笑。",
+          "nextNodeId": "c5_s10_liu"
+        },
+        {
+          "id": "c5_s10_liu",
+          "type": "dialogue",
+          "speaker": "刘庆曾",
+          "content": "（把信推过来，指尖在“共产党”三个字上点了点）有人告你。你怎么看？",
+          "nextNodeId": "c5_s10_choice"
+        },
+        {
+          "id": "c5_s10_choice",
+          "type": "choice",
+          "content": "这封信，可能是试探，也可能是真要动你——",
+          "choices": [
+            {
+              "text": "冷静反问：信里说的哪一条，有证据？",
+              "nextNodeId": "c5_s10_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 8
+                },
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": -2
+                }
+              ]
+            },
+            {
+              "text": "主动要求立案调查，以退为进",
+              "nextNodeId": "c5_s10_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 5
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "追查铅字来源，反将一军",
+              "nextNodeId": "c5_s10_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "脸色发白，急着解释",
+              "nextNodeId": "c5_s10_d",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s10_a",
+          "type": "narration",
+          "content": "你把信推回去：“铅字拼的，连个手印都没有。刘科长，这种东西要是能算数，明天我也可以拼一封，告你是共产党。”\n刘庆曾脸上的笑僵了一下，随即摆手：“玩笑，玩笑。我就是提个醒。”",
+          "nextNodeId": "c5_s10_end"
+        },
+        {
+          "id": "c5_s10_b",
+          "type": "narration",
+          "content": "你说：“既然有人告，就请科里立案查。查清楚，对我对胡先生都好。”\n刘庆曾没料到你这么硬，反而不肯接了，连说“不必不必”。事情拖了半个月，不了了之。",
+          "nextNodeId": "c5_s10_end"
+        },
+        {
+          "id": "c5_s10_c",
+          "type": "narration",
+          "content": "你托人查了西安城里几家小报馆的铅字型号，最后查到城南一家印刷铺。线索断在一个伙计身上，但刘庆曾知道你不好惹，往后说话客气了许多。",
+          "nextNodeId": "c5_s10_end"
+        },
+        {
+          "id": "c5_s10_d",
+          "type": "narration",
+          "content": "你急着解释，越说越快，连自己都听出声音发虚。刘庆曾靠在椅背上，慢慢听完，才笑着说：“别紧张，我又没说是你。”\n那之后，你的名字在他桌上多留了一份。",
+          "nextNodeId": "c5_s10_end"
+        },
+        {
+          "id": "c5_s10_end",
+          "type": "narration",
+          "content": "【冷静应对，化险为夷。】\n【当前怀疑值：{suspicion}】",
+          "nextNodeId": "c5_s11_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s11_mountain",
+      "bgLabel": "nanyutai",
+      "nodes": [
+        {
+          "id": "c5_s11_intro",
+          "type": "narration",
+          "content": "【1940年12月·南五台山】寒冬。胡宗南要上山祭父，只给了你一天准备时间。",
+          "nextNodeId": "c5_s11_hu"
+        },
+        {
+          "id": "c5_s11_hu",
+          "type": "dialogue",
+          "speaker": "胡宗南",
+          "content": "（站在窗前，背对着你）明天上山。你准备香烛祭品，我要祭父亲。",
+          "nextNodeId": "c5_s11_choice"
+        },
+        {
+          "id": "c5_s11_choice",
+          "type": "choice",
+          "content": "一天之内，要办的事堆成山——",
+          "choices": [
+            {
+              "text": "亲自采买、布置、司仪，一夜不睡也要办周全",
+              "nextNodeId": "c5_s11_a",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 10
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "采买交给副官，自己盯祭台和牌位",
+              "nextNodeId": "c5_s11_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "时间太紧，按老例办，出点小纰漏也顾不上了",
+              "nextNodeId": "c5_s11_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s11_a",
+          "type": "narration",
+          "content": "你跑遍西安城，香烛、纸箔、檀香、祭品，一样一样配齐。六张八仙桌拼成供桌，白布围起，牌位亲手摆正。第二天上山，你站在供桌旁做司仪，一整套旧礼，一步没乱。",
+          "nextNodeId": "c5_s11_end"
+        },
+        {
+          "id": "c5_s11_b",
+          "type": "narration",
+          "content": "采买交给副官，你守在山上盯祭台。白布有一角没压平，你蹲下去重新掖好；牌位偏了半寸，你伸手扶正。胡宗南看在眼里，没说话。",
+          "nextNodeId": "c5_s11_end"
+        },
+        {
+          "id": "c5_s11_c",
+          "type": "narration",
+          "content": "事情办得不算差，但香烛买少了，供桌有一角空着。胡宗南上香时看了一眼，什么也没说。下山路上，他比平时沉默。",
+          "nextNodeId": "c5_s11_end"
+        },
+        {
+          "id": "c5_s11_end",
+          "type": "narration",
+          "content": "祭文念毕，山风把纸灰卷起来。胡宗南站在碑前，很久没有动。下山时，他忽然低声念了一句：“悠悠生死别经年，魂魄不曾入梦来。”\n【祭父仪式完成。胡宗南对你特别满意。】",
+          "nextNodeId": "c5_s12_intro"
+        }
+      ]
+    },
+    {
+      "id": "c5_s12_16char",
+      "bgLabel": "dongzici",
+      "nodes": [
+        {
+          "id": "c5_s12_intro",
+          "type": "narration",
+          "content": "【1940年底·董子祠】炉火烧得很旺。胡宗南批完一摞公文，忽然把笔放下。",
+          "nextNodeId": "c5_s12_hu"
+        },
+        {
+          "id": "c5_s12_hu",
+          "type": "dialogue",
+          "speaker": "胡宗南",
+          "content": "（靠在椅背上，慢慢念）校长给我们十六个字：“东御日寇，北制共匪，西防苏俄，内慑回马。”你听听，这十六个字，哪个字最要紧？",
+          "nextNodeId": "c5_s12_choice"
+        },
+        {
+          "id": "c5_s12_choice",
+          "type": "choice",
+          "content": "你心里飞快地过了一遍这十六个字——",
+          "choices": [
+            {
+              "text": "是“制”，不是“剿”——眼下以防御为主，不会真打",
+              "nextNodeId": "c5_s12_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 6
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "装不懂，请胡宗南自己讲",
+              "nextNodeId": "c5_s12_b",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 2
+                },
+                {
+                  "stat": "insight",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "追问：那什么时候才会真打？",
+              "nextNodeId": "c5_s12_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c5_s12_a",
+          "type": "narration",
+          "content": "你说：“学生看，关键在‘制’字。制是牵制、是防备，不是剿。眼下日本人还在，西北这盘棋，先生不会先掀桌子。”\n胡宗南看了你半晌，忽然笑了：“你倒会听话听音。”",
+          "nextNodeId": "c5_s12_a_end"
+        },
+        {
+          "id": "c5_s12_a_end",
+          "type": "narration",
+          "content": "【你已掌握胡宗南的战略基调。】\n【情报判断正确，可通过王石坚上报组织。】",
+          "inventoryChanges": {
+            "add": [
+              "mem_16char"
+            ]
+          },
+          "nextNodeId": "c5_s12_check"
+        },
+        {
+          "id": "c5_s12_b",
+          "type": "narration",
+          "content": "你摇头说不敢妄测。胡宗南笑了一声，自己讲起来：东边要挡日本人，北边要防共，西边要看着苏联，内部还要压住马家军。讲完，他看了你一眼：“你啊，太谨慎。”",
+          "nextNodeId": "c5_s12_b_end"
+        },
+        {
+          "id": "c5_s12_b_end",
+          "type": "narration",
+          "content": "【你记下了十六字方针，但没能判断出胡宗南的真实意图。】",
+          "inventoryChanges": {
+            "add": [
+              "mem_16char"
+            ]
+          },
+          "nextNodeId": "c5_s12_check"
+        },
+        {
+          "id": "c5_s12_c",
+          "type": "narration",
+          "content": "你问什么时候才会真打。胡宗南没有立刻回答，端起茶杯，吹了吹浮沫：“该打的时候，自然会打。你先把机要室的事管好。”\n你听出他不想再往下说。",
+          "inventoryChanges": {
+            "add": ["mem_16char"]
+          },
+          "nextNodeId": "c5_s12_check"
+        },
+        {
+          "id": "c5_s12_check",
+          "type": "condition",
+          "condition": {
+            "stat": "suspicion",
+            "operator": ">=",
+            "value": 35,
+            "passNodeId": "c5_s12_caught",
+            "failNodeId": "c5_s13_settle"
+          }
+        },
+        {
+          "id": "c5_s12_caught",
+          "type": "ending",
+          "endingType": "caught",
+          "failure": true,
+          "endingDescription": "【结局：名册上的红圈】\n刘大军把几个月的监视记录整理成册，连同那封匿名信，一起送到胡宗南案头。\n胡宗南翻了两页，合上，只说了一句：“让他走吧。”\n你没有等到抗战胜利。1937年冬天在清华园举起的那只手，最终没能走出西安的城墙。"
+        },
+        {
+          "id": "c5_s13_settle",
+          "type": "narration",
+          "content": "【第二章结算·1938—1940】\n职位：胡宗南侍从副官兼机要秘书\n胡宗南信任度：{trust_hu}｜组织信任度：{trust_org}\n信念值：{conviction}｜洞察值：{insight}｜怀疑值：{suspicion}\n组织联系：已恢复（吴德峰、王石坚线）\n已掌握：十六字方针",
+          "nextNodeId": "c5_s13_gate"
+        },
+        {
+          "id": "c5_s13_gate",
+          "type": "condition",
+          "condition": {
+            "stat": "trust_hu",
+            "operator": ">=",
+            "value": 60,
+            "passNodeId": "c5_s13_conv",
+            "failNodeId": "c5_s13_fail"
+          }
+        },
+        {
+          "id": "c5_s13_conv",
+          "type": "condition",
+          "condition": {
+            "stat": "conviction",
+            "operator": ">=",
+            "value": 15,
+            "passNodeId": "c5_s13_pass",
+            "failNodeId": "c5_s13_fail"
+          }
+        },
+        {
+          "id": "c5_s13_pass",
+          "type": "ending",
+          "endingType": "chapter_complete",
+          "endingDescription": "【第二章完·扎根】\n你已经站进了胡宗南的核心圈。白天，你是他最信任的机要秘书；夜里，你是延安埋在西安的一双眼睛。\n1941年的风，已经从皖南吹过来了。"
+        },
+        {
+          "id": "c5_s13_fail",
+          "type": "ending",
+          "endingType": "chapter_fail",
+          "failure": true,
+          "endingDescription": "【结局：核心圈外】\n你在胡宗南身边待了下来，却始终隔着一层。重要的电文不经过你的手，重要的会议不叫你旁听。\n组织还在，联络线还在，但你离那台机器的心脏，越来越远。\n潜伏不是活着就行——离得不够近，就什么也换不来。"
+        }
+      ]
+    }
+  ]
+}

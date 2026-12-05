@@ -62,22 +62,86 @@
             'laosun_bianyi': 'laosun.png',
             'recruit_officer': 'junjing.png',
             'nv_xuesheng': 'nvxuesheng.png',
-            'player': 'player.png',
-            // 第二回角色后续补充 card 图
-            // 'guo_jianen': 'xxx.png',
-            // 'teahouse_waiter': 'xxx.png',
-            // 'tail_man': 'xxx.png',
+            // 二三四章角色（卡面统一由立绘合成，文件名即角色 id）
+            'guo_jianen': 'guo_jianen.png',
+            'teahouse_waiter': 'teahouse_waiter.png',
+            'tail_man': 'tail_man.png',
+            'hu_zongnan': 'hu_zongnan.png',
+            'li_fanglan': 'li_fanglan.png',
+            'yang_erying': 'yang_erying.png',
+            'zhang_xixian': 'zhang_xixian.png',
+            'chi_jishang': 'chi_jishang.png',
+            'xu_huanguo': 'xu_huanguo.png',
+            'wu_defeng': 'wu_defeng.png',
+            'wang_shijian': 'wang_shijian.png',
+            'liu_qingzeng': 'liu_qingzeng.png',
+            'jiang_jieshi': 'jiang_jieshi.png',
+            'fuqin': 'fuqin.png',
+            'muqin': 'muqin.png',
+            'dong_biwu': 'dong_biwu.png',
+            'tang_xiyuan': 'tang_xiyuan.png',
+            'fu_tuanzhang': 'fu_tuanzhang.png',
+            'jiaofu': 'jiaofu.png',
         }
         const file = characterCard.value ? cardMap[characterCard.value.id] : ''
         return file ? `${import.meta.env.BASE_URL}assets/card/${encodeURIComponent(file)}` : ''
     })
 
+    // 已具备立绘文件的角色 id（按 assets/figure/<id>.png 实测清单维护）
+    const PORTRAIT_IDS = new Set([
+        'chen_xiuzhen', 'chi_jishang', 'dong_biwu', 'fu_tuanzhang', 'fuqin', 'guo_jianen',
+        'hu_zongnan', 'jiang_jieshi', 'jiang_nanxiang', 'jiaofu', 'laosun_bianyi', 'li_fanglan', 'li_wanqing',
+        'liu_qingzeng', 'menwei', 'muqin', 'nv_xuesheng', 'player', 'recruit_officer',
+        'service_npc_a', 'service_npc_b', 'tail_man', 'tang_xiyuan', 'teahouse_waiter',
+        'wang_shijian', 'wu_cuilian', 'wu_defeng', 'xu_huanguo', 'yang_erying',
+        'zhang_huiru', 'zhang_xixian',
+    ])
+
+    // 说话人 → 角色 id（剧本里的中文名映射到立绘/名片 id）
+    const speakerMap: Record<string, string> = {
+        // 序幕角色
+        '蒋南翔': 'jiang_nanxiang',
+        '校工老吴': 'wu_cuilian', '老吴（校工）': 'wu_cuilian', '老吴': 'wu_cuilian',
+        '张同学': 'zhang_huiru',
+        '室友李': 'li_wanqing',
+        '门卫': 'zhang_shoutian',
+        '带孩子的妇女': 'chen_xiuzhen',
+        '老孙（便衣特务）': 'laosun_bianyi',
+        '军警': 'recruit_officer',
+        '女学生': 'nv_xuesheng',
+        // 第二回角色
+        '郭见恩': 'guo_jianen',
+        '店小二': 'teahouse_waiter',
+        '戴礼帽的男人': 'tail_man',
+        // 第二至四章角色
+        '胡宗南': 'hu_zongnan',
+        '李芳兰': 'li_fanglan',
+        '杨尔瑛': 'yang_erying',
+        '张希贤': 'zhang_xixian',
+        '池际尚': 'chi_jishang',
+        '许焕国': 'xu_huanguo',
+        '吴德峰': 'wu_defeng',
+        '王石坚': 'wang_shijian',
+        '刘庆曾': 'liu_qingzeng',
+        '蒋介石': 'jiang_jieshi',
+        '副团长': 'fu_tuanzhang',
+    }
+
+    // 角色 id 与立绘文件名不一致时的别名（人物卡仍按角色 id 走 cardMap）
+    const PORTRAIT_ALIAS: Record<string, string> = {
+        'zhang_shoutian': 'menwei',
+    }
+
     const sceneFigure = computed(() => {
-        const figure = node.value?.figure
-        if (!figure) return null
-        const file = `${figure.id}.png`
+        // 优先用节点自带的 figure；没有时按说话人回落到已有立绘的角色
+        const explicit = node.value?.figure?.id
+        const fromSpeaker = node.value?.speaker ? speakerMap[node.value.speaker] : ''
+        const figureId = explicit || fromSpeaker || ''
+        const resolved = PORTRAIT_ALIAS[figureId] ?? figureId
+        if (!resolved || !PORTRAIT_IDS.has(resolved)) return null
+        const file = `${resolved}.png`
         const src = `${import.meta.env.BASE_URL}assets/figure/${encodeURIComponent(file)}`
-        return { name: figure.id, position: 'right', src }
+        return { name: resolved, position: 'right', src }
     })
 
     const chapterTitle = computed(() => temperedScript.chapters.find(c => c.id === chapterForNode(nodeId.value, String(route.params.chapterId)))?.title ?? '淬火 1937')
@@ -131,35 +195,22 @@
         const saved = !requestedNode && store.currentChapter === id && savedBelongsToChapter && store.currentNodeId !== first && !store.completedChapters.includes(id) ? store.currentNodeId : ''
         if (saved) {
             pendingChapter.value = id
-            pendingNode.value = saved
-            nodeId.value = first
+            // 存档若停在 condition 节点，先解析到可展示节点，避免“继续”后看到空白页
+            pendingNode.value = resolveNodeId(saved)
+            nodeId.value = resolveNodeId(first)
             resumePrompt.value = true
         } else {
             store.clearChapterRuntimeItems(id)
-            nodeId.value = requestedNode || first
-            store.setProgress(id, nodeId.value)
+            const startId = resolveNodeId(requestedNode || first)
+            nodeId.value = startId
+            store.setProgress(id, startId)
+            if (findNode(startId)?.type === 'ending') store.unlockEnding(findNode(startId)!.endingType || 'unknown')
         }
         selectedChoice.value = 0
     }, { immediate: true })
 
     // 节点变化时：人物卡片、进度保存、condition 自动跳转 
     watch(node, value => {
-        const speakerMap: Record<string, string> = {
-            // 序幕角色
-            '蒋南翔': 'jiang_nanxiang',
-            '校工老吴': 'wu_cuilian', '老吴（校工）': 'wu_cuilian', '老吴': 'wu_cuilian',
-            '张同学': 'zhang_huiru',
-            '室友李': 'li_wanqing',
-            '门卫': 'zhang_shoutian',
-            '带孩子的妇女': 'chen_xiuzhen',
-            '老孙（便衣特务）': 'laosun_bianyi',
-            '军警': 'recruit_officer',
-            '女学生': 'nv_xuesheng',
-            // 第二回角色
-            '郭见恩': 'guo_jianen',
-            '店小二': 'teahouse_waiter',
-            '戴礼帽的男人': 'tail_man',
-        }
         // 匹配来源：node.characterId > speaker 映射 > figure.id
         const fromSpeaker = value?.speaker ? speakerMap[value.speaker] : ''
         const fromFigure = value?.figure?.id || ''
@@ -181,18 +232,33 @@
         store.applyEffects(effects)
     }
 
+    // 解析 condition 节点：连续判断直到落到可展示节点
+    // 初始化、读档、跳转都走这里，避免玩家停在只有背景的空白页
+    function resolveNodeId(id: string): string {
+        let current = id
+        // 防御：条件链异常时最多解析 20 层
+        for (let i = 0; i < 20; i++) {
+            const target = findNode(current)
+            if (!target) return ''
+            if (target.type !== 'condition' || !target.condition) return current
+            const next = store.evaluateCondition(target.condition)
+                ? target.condition.passNodeId
+                : target.condition.failNodeId
+            if (!next || !findNode(next)) return current
+            current = next
+        }
+        return current
+    }
+
     // 跳转节点（condition 节点自动跳过，不显示空白页）
     function moveToNode(nextId: string | undefined) {
         if (!nextId || !findNode(nextId)) { nodeId.value = ''; return }
-        nodeId.value = nextId
-        const next = findNode(nextId)
-        if (next?.type === 'condition' && next.condition) {
-            setTimeout(() => {
-                const pass = store.evaluateCondition(next.condition!)
-                const target = pass ? next.condition!.passNodeId : next.condition!.failNodeId
-                if (target) nodeId.value = target
-            }, 50)
-        }
+        const resolvedId = resolveNodeId(nextId)
+        if (!resolvedId) { nodeId.value = ''; return }
+        nodeId.value = resolvedId
+        const resolved = findNode(resolvedId)
+        // 结局节点进入即记为已解锁（引擎的 goToNode 不参与本页推进，需在此补记）
+        if (resolved?.type === 'ending') store.unlockEnding(resolved.endingType || 'unknown')
     }
 
     function applyInventoryChanges(changes?: Node['inventoryChanges']) {
@@ -248,7 +314,7 @@
 
     function retryChapter() {
         const chapter = chapterForNode(nodeId.value, String(route.params.chapterId)) ?? String(route.params.chapterId)
-        const first = firstNodeForChapter(chapter)?.id ?? ''
+        const first = resolveNodeId(firstNodeForChapter(chapter)?.id ?? '')
         nodeId.value = first
         store.setProgress(chapter, first)
         void autoSave()
@@ -257,7 +323,7 @@
     function revive() {
         const chapter = chapterForNode(nodeId.value, String(route.params.chapterId)) ?? String(route.params.chapterId)
         const retryNode = store.retryNodeId
-        const target = retryNode && chapterForNode(retryNode) === chapter ? retryNode : store.chapterCheckpoints[chapter] ?? firstNodeForChapter(chapter)?.id ?? ''
+        const target = resolveNodeId(retryNode && chapterForNode(retryNode) === chapter ? retryNode : store.chapterCheckpoints[chapter] ?? firstNodeForChapter(chapter)?.id ?? '')
         if (store.useItem('revive_card')) {
             nodeId.value = target
             store.setProgress(chapter, target)
@@ -266,15 +332,16 @@
     }
 
     function continueSaved() {
-        nodeId.value = pendingNode.value
-        store.setProgress(pendingChapter.value, pendingNode.value)
+        const target = resolveNodeId(pendingNode.value)
+        nodeId.value = target
+        store.setProgress(pendingChapter.value, target)
         resumePrompt.value = false
     }
 
     function restartFromBeginning() {
-        const first = firstNodeForChapter(pendingChapter.value)?.id ?? ''
-        nodeId.value = first
-        store.setProgress(pendingChapter.value, first)
+        const target = resolveNodeId(firstNodeForChapter(pendingChapter.value)?.id ?? '')
+        nodeId.value = target
+        store.setProgress(pendingChapter.value, target)
         resumePrompt.value = false
         void autoSave()
     }

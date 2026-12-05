@@ -35,7 +35,7 @@
 
   <!-- 详情页：资源 -->
   <section v-else-if="activeSection === 'resource'" class="detail-section">
-    <article class="feature-card"><h2>资源</h2><p>羽毛：{{ store.feathers }}</p><p>已完成：{{ store.completedChapters.length }} 章</p><p>结局：{{ store.endingsUnlocked.join('、') || '无' }}</p><p>持有道具：{{ uniqueItems.length }} 种 / 共 {{ totalItemCount }} 件</p></article>
+    <article class="feature-card"><h2>资源</h2><p>羽毛：{{ store.feathers }}</p><p>已完成：{{ store.completedChapters.length }} 章</p><p>结局：{{ endingNames.join('、') || '无' }}</p><p>持有道具：{{ uniqueItems.length }} 种 / 共 {{ totalItemCount }} 件</p></article>
   </section>
 
   <!-- 详情页：道具 -->
@@ -51,6 +51,7 @@
           <p v-if="bagItem.detail && bagItem.detail !== '无'" class="shop-detail">{{ bagItem.detail }}</p>
           <div class="bag-actions">
             <button v-if="bagItem.id === 'rebound_card'" :disabled="store.suspicion < 10" @click="useRebound">{{ store.suspicion >= 10 ? '使用（怀疑值 -5）' : '需怀疑值 ≥ 10' }}</button>
+            <button v-if="bagItem.id === 'amulet'" :disabled="store.suspicion < 12" @click="useAmulet">{{ store.suspicion >= 12 ? '使用（怀疑值 -2）' : '需怀疑值 ≥ 12' }}</button>
             <button v-if="bagItem.id === 'explore_card'" :disabled="store.hasExploreAccess" @click="useExplore">{{ store.hasExploreAccess ? '生效中…' : '使用（开启 1 小时）' }}</button>
           </div>
         </article>
@@ -85,6 +86,7 @@
     <section class="character-card">
       <button class="character-close" aria-label="关闭人物名片" title="关闭" @click="selectedCard = null">×</button>
       <img v-if="selectedPortrait" :src="selectedPortrait" :alt="selectedCard.name">
+      <div v-else class="character-portrait-fallback"><em>{{ selectedCard.name.slice(0, 1) }}</em><small>立绘整理中</small></div>
       <strong>{{ selectedCard.name }}</strong>
       <span>{{ selectedCard.role }} · {{ selectedCard.identity }}</span>
       <p v-if="selectedCard.age || selectedCard.origin">{{ selectedCard.age }} · {{ selectedCard.origin }}</p>
@@ -134,6 +136,7 @@ function statLabel(key: string): string {
     trust_father: '父亲信任',
     trust_org: '组织信任',
     worry: '牵挂',
+    trust_hu: '胡宗南信任',
   }
   return labels[key] ?? key
 }
@@ -145,22 +148,40 @@ function normalizeId(id: string): string {
   return id
 }
 
+// 单条 id 代表的真实数量：silver_10 表示 10 块银元、dryfood_5 表示 5 份干粮，其余按 1 件计
+function countOf(rawId: string): number {
+  const matched = /^(?:silver|dryfood)_(\d+)$/.exec(rawId)
+  return matched ? Number(matched[1]) : 1
+}
+
 // 去重后的背包物品列表（附带数量）
 const uniqueItems = computed(() => {
   const seen = new Map<string, number>()
   store.items.forEach(rawId => {
+    // tag_ 前缀是剧情状态标记，不属于背包道具，由 {status_tags} 单独展示
+    if (rawId.startsWith('tag_')) return
     const id = normalizeId(rawId)
-    seen.set(id, (seen.get(id) ?? 0) + 1)
+    seen.set(id, (seen.get(id) ?? 0) + countOf(rawId))
   })
   return [...seen.entries()]
     .map(([id, quantity]) => {
       const catalog = itemCatalog.find(c => c.id === id)
-      return { id, quantity, ...(catalog ?? { name: id, description: '（未知物品）' }) } as ShopItem & { quantity: number }
+      return { ...(catalog ?? { id, name: id, description: '（未知物品）', price: 0 }), quantity } as ShopItem & { quantity: number }
     })
     .sort((a, b) => (a.name ?? '').localeCompare(b.name ?? ''))
 })
 
 const totalItemCount = computed(() => uniqueItems.value.reduce((sum, item) => sum + item.quantity, 0))
+// 结局 ID 是英文枚举，展示时换成中文，避免档案页出现 prologue_complete 这类原始标识
+const endingLabels: Record<string, string> = {
+  prologue_complete: '序幕完成',
+  chapter_complete: '章节完成',
+  caught: '身份暴露',
+  failure: '任务失败',
+  chapter_fail: '任务失败',
+  unknown: '未知结局',
+}
+const endingNames = computed(() => [...new Set(store.endingsUnlocked.map(id => endingLabels[id] ?? id))])
 const unlockedCharacters = computed(() => characterCards.filter(c => store.unlockedCharacters.includes(c.id)))
 
 const selectedPortrait = computed(() => {
@@ -189,5 +210,6 @@ const selectedPortrait = computed(() => {
 
 async function save() { await saveGame(); message.value = '存档完成' }
 async function useRebound() { if (store.useItem('rebound_card')) { message.value = '触底反弹卡已使用，怀疑值降低 5 点'; await autoSave() } }
+async function useAmulet() { if (store.useItem('amulet')) { message.value = '护身符已使用，怀疑值降低 2 点'; await autoSave() } }
 async function useExplore() { if (store.useItem('explore_card')) { message.value = '探索权限已开启 1 小时'; await autoSave() } }
 </script>

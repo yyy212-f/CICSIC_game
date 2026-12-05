@@ -1,0 +1,682 @@
+{
+  "id": "chapter7",
+  "title": "第四章·决战·胜利前夜与撤离",
+  "scenes": [
+    {
+      "id": "c7_s1_victory",
+      "bgLabel": "xian_street_victory",
+      "nodes": [
+        {
+          "id": "c7_s1_intro",
+          "type": "narration",
+          "content": "【1945年8月·西安】日本投降的消息传来，整座城都沸了。鞭炮从钟楼一直响到东仓门，素不相识的人在街上互相作揖，有人哭，有人笑，有人把帽子扔上了天。\n你站在人群里，忽然想起1937年北平的那个夏天。八年了。",
+          "nextNodeId": "c7_s1_wang"
+        },
+        {
+          "id": "c7_s1_wang",
+          "type": "dialogue",
+          "speaker": "王石坚",
+          "content": "（在约定的杂货铺后院见到你，声音压得很低）中央判断，内战不可避免。胡宗南下一步的动向，将是关键中的关键。",
+          "nextNodeId": "c7_s1_choice"
+        },
+        {
+          "id": "c7_s1_choice",
+          "type": "choice",
+          "content": "抗战结束了，你的潜伏没有结束——",
+          "choices": [
+            {
+              "text": "我明白。越是胜利的时候，越要盯紧他",
+              "nextNodeId": "c7_s1_a",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_org",
+                  "change": 4
+                }
+              ]
+            },
+            {
+              "text": "问一句：我能不能撤回延安？",
+              "nextNodeId": "c7_s1_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 1
+                },
+                {
+                  "stat": "trust_org",
+                  "change": -1
+                }
+              ]
+            },
+            {
+              "text": "担心：胜利了，胡宗南会不会先动我？",
+              "nextNodeId": "c7_s1_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7_s1_a",
+          "type": "narration",
+          "content": "王石坚看了你一会儿，点头：“这句话，我原样报上去。”\n他从柜台底下摸出一包烟递给你，像普通的买卖人一样，把你送到门口。",
+          "nextNodeId": "c7_s1_end"
+        },
+        {
+          "id": "c7_s1_b",
+          "type": "narration",
+          "content": "王石坚摇头：“现在撤，等于告诉胡宗南，他身边有鬼。你走了，这条线就断了。”\n你沉默了一会儿，说：“我明白了。”",
+          "nextNodeId": "c7_s1_end"
+        },
+        {
+          "id": "c7_s1_c",
+          "type": "narration",
+          "content": "王石坚说：“所以你要比从前更稳。胜利的时候，人最容易松劲，也最容易露破绽。”\n你点头。街上的鞭炮还在响，你的手心却是凉的。",
+          "nextNodeId": "c7_s1_end"
+        },
+        {
+          "id": "c7_s1_end",
+          "type": "narration",
+          "content": "【新任务：密切监视胡宗南对延安的军事部署。】",
+          "inventoryChanges": {
+            "add": [
+              "mem_new_task"
+            ]
+          },
+          "nextNodeId": "c7_s1_promote"
+        },
+        {
+          "id": "c7_s1_promote",
+          "type": "narration",
+          "content": "【1946年·西安】抗战胜利后的第一个春天，胡宗南又给你升了一级——上校。\n授衔那天他没多说什么，只在你肩上拍了一下：“往后的事，比打仗难。”\n你穿着新制的呢子军服站在镜子前，忽然想起1937年那个穿长衫的自己。",
+          "nextNodeId": "c7_s2_intro"
+        }
+      ]
+    },
+    {
+      "id": "c7_s2_plan",
+      "bgLabel": "dongzici",
+      "nodes": [
+        {
+          "id": "c7_s2_intro",
+          "type": "narration",
+          "content": "【1946年—1947年初·西安董子祠】胡宗南奉命拟订进攻延安的详细作战方案。作战室的门又锁上了，进出的人都换了新面孔。\n你借着机要秘书的身份，一份一份地看，一页一页地记。",
+          "nextNodeId": "c7_s2_plan"
+        },
+        {
+          "id": "c7_s2_plan",
+          "type": "narration",
+          "content": "你拿到了四样东西：\n一、《攻略延安作战计划》全文；\n二、兵力部署图；\n三、进攻时间表；\n四、后勤保障方案。\n【绝密情报已获取！这是1943年之后的又一次决定性时刻。】",
+          "nextNodeId": "c7_s2_choice"
+        },
+        {
+          "id": "c7_s2_choice",
+          "type": "choice",
+          "content": "四样东西，带出去任何一样都是死罪。你选择——",
+          "choices": [
+            {
+              "text": "夜里分批抄录，只带抄件出去",
+              "nextNodeId": "c7_s2_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "借城里的照相馆，拍成微型胶卷",
+              "nextNodeId": "c7_s2_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "把原件夹在公文包里，连夜带出",
+              "nextNodeId": "c7_s2_c",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 5
+                }
+              ]
+            },
+            {
+              "text": "只记要点，不冒险带实物",
+              "nextNodeId": "c7_s2_d",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 1
+                },
+                {
+                  "stat": "trust_org",
+                  "change": -2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7_s2_a",
+          "type": "narration",
+          "content": "你连着三个夜晚留在机要室，把计划拆成几段抄。每抄完一页，就把原稿按顺序放回，连纸角的折痕都对好。\n第四天，你把抄件分成三份，走了三条不同的路送出去。",
+          "nextNodeId": "c7_s2_end"
+        },
+        {
+          "id": "c7_s2_b",
+          "type": "narration",
+          "content": "你借口给胡宗南洗印纪念照，把计划一页页拍成胶卷。照相馆的师傅只管冲印，不问内容。\n胶卷交到王石坚手里时，只有小指头那么大。",
+          "nextNodeId": "c7_s2_end"
+        },
+        {
+          "id": "c7_s2_c",
+          "type": "narration",
+          "content": "你把原件夹在公文包底层，上面压着几份无关的例行公文。出门时，卫兵照例敬礼，没有开包检查。\n你在巷子里走了很久，直到确认身后没有人，才敢把包换到另一只手上。",
+          "nextNodeId": "c7_s2_end"
+        },
+        {
+          "id": "c7_s2_d",
+          "type": "narration",
+          "content": "你只记了兵力与时间，没有带出原文。情报送出去了，但细节不够，延安那边后来又追问了两次。",
+          "nextNodeId": "c7_s2_end"
+        },
+        {
+          "id": "c7_s2_end",
+          "type": "narration",
+          "content": "【情报已送出。】\n【组织信任度提升。】",
+          "effects": [
+            {
+              "stat": "trust_org",
+              "change": 5
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "intel_attack_sbe"
+            ]
+          },
+          "nextNodeId": "c7_s3_intro"
+        }
+      ]
+    },
+    {
+      "id": "c7_s3_luochuan",
+      "bgLabel": "luochuan_hq",
+      "nodes": [
+        {
+          "id": "c7_s3_intro",
+          "type": "narration",
+          "content": "【1947年3月·洛川】胡宗南进驻洛川，设立前进指挥所，准备亲率大军进攻延安。你随行，继续担任机要秘书。\n指挥所里电话铃声不断，作战参谋进进出出，门口的卫兵比平时多了一倍。",
+          "nextNodeId": "c7_s3_risk"
+        },
+        {
+          "id": "c7_s3_risk",
+          "type": "condition",
+          "condition": {
+            "stat": "trust_hu",
+            "operator": ">=",
+            "value": 85,
+            "passNodeId": "c7_s3_risk_high",
+            "failNodeId": "c7_s3_risk_low"
+          }
+        },
+        {
+          "id": "c7_s3_risk_high",
+          "type": "narration",
+          "content": "【风险判定】\n指挥所戒备：极高\n胡宗南对你的信任：极高（可利用）\n王石坚联络状态：正常\n当前怀疑值：{suspicion}",
+          "nextNodeId": "c7_s3_choice"
+        },
+        {
+          "id": "c7_s3_risk_low",
+          "type": "narration",
+          "content": "【风险判定】\n指挥所戒备：极高\n胡宗南对你的信任：一般（需谨慎）\n王石坚联络状态：正常\n当前怀疑值：{suspicion}",
+          "nextNodeId": "c7_s3_choice"
+        },
+        {
+          "id": "c7_s3_choice",
+          "type": "choice",
+          "content": "最后的进攻方案就在你手里，必须在总攻前送出去——",
+          "choices": [
+            {
+              "text": "深夜借巡查出营，亲手交给王石坚",
+              "nextNodeId": "c7_s3_a",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 6
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "把胶卷塞进要送洗的军装，随洗衣房出营",
+              "nextNodeId": "c7_s3_b",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 1
+                }
+              ]
+            },
+            {
+              "text": "让交通员扮成送菜贩子，从后门进营",
+              "nextNodeId": "c7_s3_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 3
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 3
+                }
+              ]
+            },
+            {
+              "text": "等胡宗南离开洛川再送，稳妥第一",
+              "nextNodeId": "c7_s3_d",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": -4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": -2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7_s3_a",
+          "type": "narration",
+          "content": "后半夜，你借口查哨，沿着营区走了一圈。走到西墙的缺口，你把叠成指甲盖大的纸片塞进砖缝。\n第二天清晨，砖缝空了。",
+          "nextNodeId": "c7_s3_check"
+        },
+        {
+          "id": "c7_s3_b",
+          "type": "narration",
+          "content": "你把胶卷缝进一件旧军装的衣角，混在要送洗的衣服里，交给洗衣房的老妇人。她挑着担子出营时，卫兵只掀开看了一眼。\n当天下午，胶卷到了王石坚手里。",
+          "nextNodeId": "c7_s3_check"
+        },
+        {
+          "id": "c7_s3_c",
+          "type": "narration",
+          "content": "交通员挑着两筐萝卜，从后门进来。你在灶房门口接过菜筐，把情报压在筐底。他出去时，卫兵还顺手拿了两个萝卜。",
+          "nextNodeId": "c7_s3_check"
+        },
+        {
+          "id": "c7_s3_d",
+          "type": "narration",
+          "content": "你等了三天，直到胡宗南去前线视察，才把情报送出去。\n情报送到时，延安已经开始转移，但时间比预想的紧。",
+          "nextNodeId": "c7_s3_check"
+        },
+        {
+          "id": "c7_s3_check",
+          "type": "condition",
+          "condition": {
+            "stat": "suspicion",
+            "operator": ">=",
+            "value": 35,
+            "passNodeId": "c7_s3_caught",
+            "failNodeId": "c7_s3_result"
+          }
+        },
+        {
+          "id": "c7_s3_caught",
+          "type": "ending",
+          "endingType": "caught",
+          "failure": true,
+          "endingDescription": "【结局：洛川的夜】\n指挥所的宪兵在凌晨封了机要室。你的抽屉被撬开，里面有一张写了一半的电文底稿。\n胡宗南没有见你。唐西园来传话时，只说了一句：“先生问你，为什么。”\n你没有回答。窗外的天正在亮，远处的山脊上，隐约有队伍在动。"
+        },
+        {
+          "id": "c7_s3_result",
+          "type": "narration",
+          "content": "【情报已送达中央。党中央决定：主动撤离延安。】\n【毛泽东说：“以一个延安换取全中国。”】",
+          "effects": [
+            {
+              "stat": "conviction",
+              "change": 8
+            },
+            {
+              "stat": "trust_org",
+              "change": 8
+            }
+          ],
+          "inventoryChanges": {
+            "add": [
+              "status_quancheng"
+            ]
+          },
+          "nextNodeId": "c7_s4_intro"
+        }
+      ]
+    },
+    {
+      "id": "c7_s4_empty",
+      "bgLabel": "yanan_empty",
+      "nodes": [
+        {
+          "id": "c7_s4_intro",
+          "type": "narration",
+          "content": "【1947年3月19日·延安】胡宗南的部队进入延安。城中空无一人，窑洞的门都开着，锅灶是冷的，井台上连一只桶都没留下。\n胡宗南站在城头，神色复杂。他期待已久的“胜利”，只是一座空城。",
+          "nextNodeId": "c7_s4_mono"
+        },
+        {
+          "id": "c7_s4_mono",
+          "type": "narration",
+          "content": "你站在他身后，内心波澜起伏。\n这座城，是我党十几年的根据地。我亲手将它的作战计划交给了敌人。但我知道——这不是出卖，而是为了更大的胜利。毛泽东说，存人失地，人地皆存。胡宗南得到的，不过是一座空城。",
+          "nextNodeId": "c7_s4_choice"
+        },
+        {
+          "id": "c7_s4_choice",
+          "type": "choice",
+          "content": "城头上的风很大。胡宗南忽然开口：“你说，我们这算赢了吗？”",
+          "choices": [
+            {
+              "text": "沉默，站在他身后，什么也不说",
+              "nextNodeId": "c7_s4_a",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "如实说：这是一座空城",
+              "nextNodeId": "c7_s4_b",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 3
+                },
+                {
+                  "stat": "trust_hu",
+                  "change": -3
+                }
+              ]
+            },
+            {
+              "text": "劝他：得民心者得天下",
+              "nextNodeId": "c7_s4_c",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 4
+                },
+                {
+                  "stat": "insight",
+                  "change": 2
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "陪他把这场“胜利”演完",
+              "nextNodeId": "c7_s4_d",
+              "effects": [
+                {
+                  "stat": "trust_hu",
+                  "change": 6
+                },
+                {
+                  "stat": "conviction",
+                  "change": -2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7_s4_a",
+          "type": "narration",
+          "content": "你没有说话。胡宗南在城头站了很久，风把他的大衣下摆吹得啪啪响。\n下山时，他只说了一句：“进城吧。”",
+          "nextNodeId": "c7_s4_end"
+        },
+        {
+          "id": "c7_s4_b",
+          "type": "narration",
+          "content": "你说：“先生，这是一座空城。”\n胡宗南转过头看你，目光很冷。过了几秒，他忽然笑了一下：“我知道。”\n那两个字，比发火更重。",
+          "nextNodeId": "c7_s4_end"
+        },
+        {
+          "id": "c7_s4_c",
+          "type": "narration",
+          "content": "你说：“城是空的，人心不是。得民心者得天下。”\n胡宗南没有接话，只是看着远处的山。很久之后，他说：“你这话，不该在这个地方说。”",
+          "nextNodeId": "c7_s4_end"
+        },
+        {
+          "id": "c7_s4_d",
+          "type": "narration",
+          "content": "你陪着他检阅入城部队，陪着他听记者拍照，陪着他在空窑洞前发表讲话。\n夜里回到住处，你把门窗关好，坐了很久。",
+          "nextNodeId": "c7_s4_end"
+        },
+        {
+          "id": "c7_s4_end",
+          "type": "narration",
+          "content": "【延安已是一座空城。】\n【你完成了潜伏生涯中最后一次、也是最重要的一次情报传递。】",
+          "nextNodeId": "c7_s5_intro"
+        }
+      ]
+    },
+    {
+      "id": "c7_s5_depart",
+      "bgLabel": "xian_departure",
+      "nodes": [
+        {
+          "id": "c7_s5_intro",
+          "type": "narration",
+          "content": "【1947年5月·西安】胡宗南决定保送你去美国留学。",
+          "nextNodeId": "c7_s5_hu"
+        },
+        {
+          "id": "c7_s5_hu",
+          "type": "dialogue",
+          "speaker": "胡宗南",
+          "content": "（把一份保送材料推到你面前）你在西北干了十年，应该出去见识见识。去美国，学点真本事回来。",
+          "nextNodeId": "c7_s5_night"
+        },
+        {
+          "id": "c7_s5_night",
+          "type": "narration",
+          "content": "【最后一夜·东仓门21号】你独自一人收拾行李。窗外是西安的夜色，远处隐约传来哨兵的口令声。\n十年。1937年那个走出清华西门的青年，如今已是国民党上校。",
+          "nextNodeId": "c7_s5_mono"
+        },
+        {
+          "id": "c7_s5_mono",
+          "type": "narration",
+          "content": "十年来，我活在两个世界里——白天是胡宗南最信任的秘书，深夜是延安在敌人心脏的眼睛。\n我见过蒋介石、蒋纬国，听过他们的秘密、他们的狂想、他们的恐惧。我送出过决定命运的情报，也经历过无数个提心吊胆的夜晚。\n明天，我将离开这片土地，去往大洋彼岸。但我知道——我会回来。这片土地，是我的根。",
+          "nextNodeId": "c7_s5_choice"
+        },
+        {
+          "id": "c7_s5_choice",
+          "type": "choice",
+          "content": "最后一夜，你决定——",
+          "choices": [
+            {
+              "text": "烧掉所有可能牵连的纸片，一件不留",
+              "nextNodeId": "c7_s5_a",
+              "effects": [
+                {
+                  "stat": "suspicion",
+                  "change": -5
+                }
+              ]
+            },
+            {
+              "text": "给组织写最后一封报告，把这十年交代清楚",
+              "nextNodeId": "c7_s5_b",
+              "effects": [
+                {
+                  "stat": "trust_org",
+                  "change": 4
+                },
+                {
+                  "stat": "suspicion",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "去看一眼东仓门的旧居，和这十年告别",
+              "nextNodeId": "c7_s5_c",
+              "effects": [
+                {
+                  "stat": "insight",
+                  "change": 2
+                },
+                {
+                  "stat": "conviction",
+                  "change": 2
+                }
+              ]
+            },
+            {
+              "text": "什么也不做，坐在窗前等天亮",
+              "nextNodeId": "c7_s5_d",
+              "effects": [
+                {
+                  "stat": "conviction",
+                  "change": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c7_s5_a",
+          "type": "narration",
+          "content": "你把抽屉里的纸片一张张投进火盆。火苗舔上纸角，字迹卷曲、发黑。\n最后一页烧完，你把灰烬捣碎，倒进马桶，冲了两遍。",
+          "nextNodeId": "c7_s5_end"
+        },
+        {
+          "id": "c7_s5_b",
+          "type": "narration",
+          "content": "你在灯下写了很久。写北平的雪，写武汉的江，写西安的九个冬天。写完，你把信折好，交给约定的人。\n回来时，天已经蒙蒙亮了。",
+          "nextNodeId": "c7_s5_end"
+        },
+        {
+          "id": "c7_s5_c",
+          "type": "narration",
+          "content": "你走到东仓门，在那座旧居前站了一会儿。门房换了人，院里的树长高了。\n你没有进去，只在外头站到哨兵换岗。",
+          "nextNodeId": "c7_s5_end"
+        },
+        {
+          "id": "c7_s5_d",
+          "type": "narration",
+          "content": "你坐在窗前，没有点灯。西安的夜色一点一点退下去，远处的鸡叫了。\n十年，就这样过去了。",
+          "nextNodeId": "c7_s5_end"
+        },
+        {
+          "id": "c7_s5_end",
+          "type": "narration",
+          "content": "【1947年5月，你离开胡宗南部队。】\n【1947年8月，你乘船离开上海，赴美留学。】",
+          "nextNodeId": "c7_s6_settle"
+        }
+      ]
+    },
+    {
+      "id": "c7_s6_final",
+      "bgLabel": "",
+      "nodes": [
+        {
+          "id": "c7_s6_settle",
+          "type": "narration",
+          "content": "【全文结算·十年潜伏】\n胡宗南信任度：{trust_hu}｜组织信任度：{trust_org}\n信念值：{conviction}｜洞察值：{insight}｜最终怀疑值：{suspicion}\n潜伏时长：10年\n已送出重要情报：闪击延安作战计划、攻略陕北作战计划\n已解锁：【闲棋冷子】【四圈之才】【力挽狂澜】【空城之计】",
+          "nextNodeId": "c7_s6_gate1"
+        },
+        {
+          "id": "c7_s6_gate1",
+          "type": "condition",
+          "condition": {
+            "stat": "trust_hu",
+            "operator": ">=",
+            "value": 110,
+            "passNodeId": "c7_s6_gate2",
+            "failNodeId": "c7_s6_gate3"
+          }
+        },
+        {
+          "id": "c7_s6_gate2",
+          "type": "condition",
+          "condition": {
+            "stat": "suspicion",
+            "operator": "<=",
+            "value": 25,
+            "passNodeId": "c7_s6_end_a",
+            "failNodeId": "c7_s6_end_b"
+          }
+        },
+        {
+          "id": "c7_s6_gate3",
+          "type": "condition",
+          "condition": {
+            "stat": "trust_hu",
+            "operator": ">=",
+            "value": 85,
+            "passNodeId": "c7_s6_end_b",
+            "failNodeId": "c7_s6_end_c"
+          }
+        },
+        {
+          "id": "c7_s6_end_a",
+          "type": "ending",
+          "endingType": "chapter_complete",
+          "endingDescription": "【结局：全身而退】\n胡宗南亲自送你上飞机。他握着你的手说：“早点回来。”你点头，说：“先生保重。”\n1947年8月，你乘船离开上海。1950年，你辗转回到新中国。\n十年的潜伏，没有一枪一弹，却抵得过千军万马。你走的时候，没有人知道你的名字；你回来的时候，历史已经记住了那些在黑暗中守望光明的人。\n【全文完】"
+        },
+        {
+          "id": "c7_s6_end_b",
+          "type": "ending",
+          "endingType": "chapter_complete",
+          "endingDescription": "【结局：平安离场】\n你离开了西安，也离开了那十年的双重生活。\n身后没有追兵，档案里没有污点，只是有几份没有查清的问号，跟着你上了船。\n1950年，你回到新中国。有人问起西北的岁月，你只说：“我在那边，做了该做的事。”\n【全文完】"
+        },
+        {
+          "id": "c7_s6_end_c",
+          "type": "ending",
+          "endingType": "chapter_complete",
+          "endingDescription": "【结局：黯然离场】\n你走的时候，胡宗南没有来送。唐西园把机票交给你，说先生身体不适。\n你知道，那层信任已经薄了。十年的潜伏，你活了下来，也带走了该带走的东西；但有些门，从此不会再为你打开。\n1950年，你回到新中国。船靠岸时，你站在甲板上，很久没有动。\n【全文完】"
+        }
+      ]
+    }
+  ]
+}

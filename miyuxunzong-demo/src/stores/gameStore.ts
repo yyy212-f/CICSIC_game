@@ -1,10 +1,10 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
-import type { PlayerStats, SaveData, Node } from '../types'
+import type { PlayerStats, SaveData, Node, NodeEffect } from '../types'
 import { chapterRuntimeItems } from '../data/gameData'
 
 export const useGameStore = defineStore('game', () => {
-  const stats = ref<PlayerStats>({ suspicion:0, insight:3, conviction:5, trust_father:0, trust_org:0, worry:0 })
+  const stats = ref<PlayerStats>({ suspicion:0, insight:3, conviction:5, trust_father:0, trust_org:0, worry:0, trust_hu:0 })
   const feathers = ref(0)
   const items = ref<string[]>([])
   const fragments = ref<string[]>([])
@@ -25,8 +25,16 @@ export const useGameStore = defineStore('game', () => {
   const suspicion = computed(() => stats.value.suspicion)
   const hasExploreAccess = computed(() => exploreUntil.value > Date.now())
 
-  function applyEffects(effects?: { stat: string; change: number }[]) {
+  function applyEffects(effects?: NodeEffect[]) {
     effects?.forEach(e => {
+      // 状态标记：写入 tag_<flag>，由 {status_tags} 渲染，并随存档持久化
+      // 这类物品不进背包列表，章节切换也不会被清理
+      if ('flag' in e) {
+        const tagId = `tag_${e.flag}`
+        if (e.value === false) removeItem(tagId)
+        else addItem(tagId)
+        return
+      }
       const key = e.stat as keyof PlayerStats
       if (key in stats.value) (stats.value as any)[key] += e.change
     })
@@ -64,6 +72,10 @@ export const useGameStore = defineStore('game', () => {
       stats.value.suspicion = Math.max(0, stats.value.suspicion - 5)
     }
     else if (id === 'revive_card') { removeItem(id); return true }
+    else if (id === 'amulet') {
+      if (stats.value.suspicion < 12) return false
+      stats.value.suspicion = Math.max(0, stats.value.suspicion - 2)
+    }
     else if (id === 'explore_card') startExploreHour()
     else return false
     removeItem(id); return true
@@ -99,7 +111,17 @@ export const useGameStore = defineStore('game', () => {
   }
 
   function loadSave(data: SaveData) {
-    stats.value = { ...data.stats }
+    // 旧存档没有 trust_hu 字段，逐项兜底，避免新章节数值读到 undefined
+    const saved = data.stats as Partial<PlayerStats>
+    stats.value = {
+      suspicion: saved.suspicion ?? 0,
+      insight: saved.insight ?? 3,
+      conviction: saved.conviction ?? 5,
+      trust_father: saved.trust_father ?? 0,
+      trust_org: saved.trust_org ?? 0,
+      worry: saved.worry ?? 0,
+      trust_hu: saved.trust_hu ?? 0,
+    }
     feathers.value = data.inventory.feathers
     items.value = [...data.inventory.items]
     fragments.value = [...data.collectibles.fragments]
@@ -116,7 +138,7 @@ export const useGameStore = defineStore('game', () => {
   }
 
   function resetGame() {
-    stats.value = { suspicion:0, insight:3, conviction:5, trust_father:0, trust_org:0, worry:0 }
+    stats.value = { suspicion:0, insight:3, conviction:5, trust_father:0, trust_org:0, worry:0, trust_hu:0 }
     feathers.value = 0
     items.value = []
     fragments.value = []

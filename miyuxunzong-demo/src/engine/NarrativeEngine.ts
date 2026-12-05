@@ -1,5 +1,15 @@
 import { useGameStore } from '../stores/gameStore'
+import { itemCatalog } from '../data/resourceData'
 import type { Script, Node, Choice } from '../types'
+
+// 背包 id -> 中文名，用于 {inventory} 占位符渲染
+const itemNameMap = new Map(itemCatalog.map(item => [item.id, item.name]))
+
+// silver_10 / dryfood_5 这类带数量的 id，拆出基础 id 与数量
+function parseStackId(rawId: string): { base: string; count: number } {
+  const matched = /^(silver|dryfood)_(\d+)$/.exec(rawId)
+  return matched ? { base: matched[1], count: Number(matched[2]) } : { base: rawId, count: 1 }
+}
 
 export class NarrativeEngine {
   private script: Script
@@ -131,6 +141,8 @@ export class NarrativeEngine {
             'tag_burned_book': '烧书被校工留意',
             'tag_gave_book': '赠书达成默契',
             'tag_rewrapped_book': '改书皮室友起疑',
+            'tag_tracked': '被便衣跟踪',
+            'tag_flag_parent_care': '父母的牵挂',
         }
         return text.replace(/\{(\w+)\}/g, (match, key: string) => {
             // 属性值替换
@@ -139,7 +151,12 @@ export class NarrativeEngine {
             // 背包道具列表
             if (key === 'inventory') {
                 const realItems = this.store.items.filter(i => !i.startsWith('tag_'))
-                return realItems.length > 0 ? realItems.join('、') : '无'
+                const labels = realItems.map(rawId => {
+                    const { base, count } = parseStackId(rawId)
+                    const name = itemNameMap.get(base) ?? base
+                    return count > 1 ? `${name}×${count}` : name
+                })
+                return labels.length > 0 ? labels.join('、') : '无'
             }
             // 状态标记列表（自动扫描 tag_ 开头的物品，转换成中文）
             if (key === 'status_tags') {
