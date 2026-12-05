@@ -102,6 +102,7 @@ import { useRouter } from 'vue-router'
 import { useGameStore } from '../stores/gameStore'
 import { autoSave, saveGame } from '../engine/SaveManager'
 import { characterCards, itemCatalog } from '../data/resourceData'
+import { cardImageUrl } from '../data/cardAssets'
 import type { CharacterCard } from '../types'
 import type { ShopItem } from '../data/resourceData'
 
@@ -184,29 +185,7 @@ const endingLabels: Record<string, string> = {
 const endingNames = computed(() => [...new Set(store.endingsUnlocked.map(id => endingLabels[id] ?? id))])
 const unlockedCharacters = computed(() => characterCards.filter(c => store.unlockedCharacters.includes(c.id)))
 
-const selectedPortrait = computed(() => {
-  // 与 NarrativePage.vue 的 cardMap 保持同步
-  const cardMap: Record<string, string> = {
-    // 序幕已确定有 card 图的角色
-    'jiang_nanxiang': 'jiangnanxiang.png',
-    'zhang_shoutian': 'menwei.png',
-    'su_wenbin': 'xiaomenkoubianyi.png',
-    'zhang_huiru': 'zhangtongxue.png',
-    'li_wanqing': 'litongxue.png',
-    'chen_xiuzhen': 'funv.png',
-    'wu_cuilian': 'xiaogonglaowu.png',
-    'laosun_bianyi': 'laosun.png',
-    'recruit_officer': 'junjing.png',
-    'nv_xuesheng': 'nvxuesheng.png',
-    'player': 'player.png',
-    // 第二回角色后续补充 card 图
-    // 'guo_jianen': 'xxx.png',
-    // 'teahouse_waiter': 'xxx.png',
-    // 'tail_man': 'xxx.png',
-  }
-  const file = selectedCard.value ? cardMap[selectedCard.value.id] : ''
-  return file ? `${import.meta.env.BASE_URL}assets/card/${encodeURIComponent(file)}` : ''
-})
+const selectedPortrait = computed(() => cardImageUrl(selectedCard.value?.id))
 
 async function save() { await saveGame(); message.value = '存档完成' }
 async function useRebound() { if (store.useItem('rebound_card')) { message.value = '触底反弹卡已使用，怀疑值降低 5 点'; await autoSave() } }

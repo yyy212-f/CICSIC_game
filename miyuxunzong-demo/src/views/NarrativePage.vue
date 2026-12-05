@@ -36,6 +36,7 @@
     import { autoSave } from '../engine/SaveManager'
     import { NarrativeEngine } from '../engine/NarrativeEngine'
     import { characterCards } from '../data/resourceData'
+    import { cardImageUrl } from '../data/cardAssets'
 
     const route = useRoute(); const router = useRouter(); const store = useGameStore()
     const engine = new NarrativeEngine(temperedScript)
@@ -48,44 +49,8 @@
 
     const node = computed(() => nodeId.value ? findNode(nodeId.value) : null)
 
-    const characterPortrait = computed(() => {
-        // card 文件夹图片映射（仅序幕角色有专属 card 图，第二回角色后续补充）
-        const cardMap: Record<string, string> = {
-            // 序幕已确定有 card 图的角色
-            'jiang_nanxiang': 'jiangnanxiang.png',
-            'zhang_shoutian': 'menwei.png',
-            'su_wenbin': 'xiaomenkoubianyi.png',
-            'zhang_huiru': 'zhangtongxue.png',
-            'li_wanqing': 'litongxue.png',
-            'chen_xiuzhen': 'funv.png',
-            'wu_cuilian': 'xiaogonglaowu.png',
-            'laosun_bianyi': 'laosun.png',
-            'recruit_officer': 'junjing.png',
-            'nv_xuesheng': 'nvxuesheng.png',
-            // 二三四章角色（卡面统一由立绘合成，文件名即角色 id）
-            'guo_jianen': 'guo_jianen.png',
-            'teahouse_waiter': 'teahouse_waiter.png',
-            'tail_man': 'tail_man.png',
-            'hu_zongnan': 'hu_zongnan.png',
-            'li_fanglan': 'li_fanglan.png',
-            'yang_erying': 'yang_erying.png',
-            'zhang_xixian': 'zhang_xixian.png',
-            'chi_jishang': 'chi_jishang.png',
-            'xu_huanguo': 'xu_huanguo.png',
-            'wu_defeng': 'wu_defeng.png',
-            'wang_shijian': 'wang_shijian.png',
-            'liu_qingzeng': 'liu_qingzeng.png',
-            'jiang_jieshi': 'jiang_jieshi.png',
-            'fuqin': 'fuqin.png',
-            'muqin': 'muqin.png',
-            'dong_biwu': 'dong_biwu.png',
-            'tang_xiyuan': 'tang_xiyuan.png',
-            'fu_tuanzhang': 'fu_tuanzhang.png',
-            'jiaofu': 'jiaofu.png',
-        }
-        const file = characterCard.value ? cardMap[characterCard.value.id] : ''
-        return file ? `${import.meta.env.BASE_URL}assets/card/${encodeURIComponent(file)}` : ''
-    })
+    // 人物卡面与图鉴共用一份清单，避免两处各写一遍导致不同步
+    const characterPortrait = computed(() => cardImageUrl(characterCard.value?.id))
 
     // 已具备立绘文件的角色 id（按 assets/figure/<id>.png 实测清单维护）
     const PORTRAIT_IDS = new Set([
