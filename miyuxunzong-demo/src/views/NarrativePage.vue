@@ -52,7 +52,7 @@
     // 人物卡面与图鉴共用一份清单，避免两处各写一遍导致不同步
     const characterPortrait = computed(() => cardImageUrl(characterCard.value?.id))
 
-    // 已具备立绘文件的角色 id（按 assets/figure/<id>.png 实测清单维护）
+    // 已具备立绘文件的角色 id（按 assets/figure/<id>.webp 实测清单维护）
     const PORTRAIT_IDS = new Set([
         'chen_xiuzhen', 'chi_jishang', 'dong_biwu', 'fu_tuanzhang', 'fuqin', 'guo_jianen',
         'hu_zongnan', 'jiang_jieshi', 'jiang_nanxiang', 'jiaofu', 'laosun_bianyi', 'li_fanglan', 'li_wanqing',
@@ -104,7 +104,7 @@
         const figureId = explicit || fromSpeaker || ''
         const resolved = PORTRAIT_ALIAS[figureId] ?? figureId
         if (!resolved || !PORTRAIT_IDS.has(resolved)) return null
-        const file = `${resolved}.png`
+        const file = `${resolved}.webp`
         const src = `${import.meta.env.BASE_URL}assets/figure/${encodeURIComponent(file)}`
         return { name: resolved, position: 'right', src }
     })
@@ -119,9 +119,8 @@
     const sceneStyle = computed(() => {
         const bgLabel = sceneForNode(nodeId.value, String(route.params.chapterId))?.bgLabel
         if (!bgLabel) return {}
-        const extension = ['scene0_Marx', 'scene0_dormitory'].includes(bgLabel) ? 'jpg' : 'png'
         const pageUrl = window.location.href.split('#', 1)[0]
-        const assetUrl = new URL(`${import.meta.env.BASE_URL}assets/backgrounds/${bgLabel}.${extension}`, pageUrl).href
+        const assetUrl = new URL(`${import.meta.env.BASE_URL}assets/backgrounds/${bgLabel}.webp`, pageUrl).href
         return {
             backgroundImage: `url("${assetUrl}")`,
             backgroundPosition: 'center',

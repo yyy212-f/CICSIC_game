@@ -46,7 +46,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .map-node.utility { background: #273029; }
 .map-board { display: grid; place-items: center; width: 100%; min-height: calc(100vh - 80px); margin: 0 auto; padding: 8px 0; overflow: hidden; background: #1a130d; border-radius: 6px; }
 /* 关键：舞台固定为底图比例（1029×681），底图 100% 铺满，POI 百分比坐标才能与地标一一对应 */
-.map-stage { position: relative; width: min(100%, calc((100vh - 104px) * 1.5110)); aspect-ratio: 1029 / 681; overflow: hidden; border-radius: 6px; background: #1a130d url("/assets/backgrounds/map_1.jpg") center/100% 100% no-repeat; box-shadow: 0 0 40px rgba(0,0,0,.5); }
+.map-stage { position: relative; width: min(100%, calc((100vh - 104px) * 1.5110)); aspect-ratio: 1029 / 681; overflow: hidden; border-radius: 6px; background: #1a130d url("/assets/backgrounds/map_1.webp") center/100% 100% no-repeat; box-shadow: 0 0 40px rgba(0,0,0,.5); }
 .map-pin { position: absolute; z-index: 2; display: grid; min-width: 100px; min-height: 0; padding: 0; transform: translate(-50%, -18px); border: 0; background: transparent; color: #f6edc7 !important; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.9); }
 .map-pin .pin-place { justify-self: center; margin-top: 3px; padding: 1px 6px; border-radius: 3px; background: rgba(13,22,17,.66); color: #e4cf94; font-size: 10px; font-style: normal; letter-spacing: .5px; }
 .map-pin b { display: grid; place-items: center; width: 36px; height: 36px; margin: auto; border: 2px solid #e4c55d; border-radius: 50%; background: rgba(26, 39, 32, .88); color: #e4c55d; backdrop-filter: blur(2px); box-shadow: 0 2px 8px rgba(0,0,0,.5); }
@@ -84,7 +84,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .feature-page { max-width: 1180px; margin: 0 auto; }
 .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .feature-card { padding: 20px; border: 1px solid #d2a18d; background: #fff8f0; }
-.station-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/intelligence_platform.png") center/cover no-repeat; background-attachment: fixed; }
+.station-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/intelligence_platform.webp") center/cover no-repeat; background-attachment: fixed; }
 .station-page::before { content: ''; position: fixed; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(12,8,6,.55), rgba(12,8,6,.75)); pointer-events: none; }
 .station-page > * { position: relative; z-index: 1; }
 .station-page .eyebrow { color: #f5c56b; }
@@ -95,7 +95,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .station-page .muted { color: #b8a898; }
 .station-page .morse-table b { color: #5a3a2a; }
 .station-page .morse-table code { color: #2a1a14; }
-.market-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/store.png") center/cover no-repeat; background-attachment: fixed; }
+.market-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/store.webp") center/cover no-repeat; background-attachment: fixed; }
 .market-page::before { content: ''; position: fixed; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(12,8,6,.5), rgba(12,8,6,.7)); pointer-events: none; }
 .market-page > * { position: relative; z-index: 1; }
 .market-page .topbar h1 { color: #f4e9dc; }
@@ -135,7 +135,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .bag-btn .bag-badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: #c47a61; color: #fff; font-size: 11px; font-weight: 700; line-height: 1; }
 .bag-btn-floating { position: fixed; top: 16px; right: 16px; z-index: 50; }
 /* END 背包专用 */
-.fragment-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/clue_background.png") center/cover no-repeat; background-attachment: fixed; }
+.fragment-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/clue_background.webp") center/cover no-repeat; background-attachment: fixed; }
 .fragment-page::before { content: ''; position: fixed; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(12,8,6,.5), rgba(12,8,6,.7)); pointer-events: none; }
 .fragment-page > * { position: relative; z-index: 1; }
 .fragment-page .topbar h1 { color: #f4e9dc; }
@@ -145,7 +145,7 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .fragment-page .feature-card button:not(.primary) { color: #3b211d; }
 .fragment-page .muted { color: #b8a898; }
 .fragment-page .notice { border-color: #d4a84b; background: rgba(60,46,20,.82); color: #f5c56b; }
-.cinema-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/question_bank.png") center/cover no-repeat; background-attachment: fixed; }
+.cinema-page { min-height: 100vh; padding: 24px; background: #1a130d url("/assets/backgrounds/question_bank.webp") center/cover no-repeat; background-attachment: fixed; }
 .cinema-page .topbar h1 { color: #f4e9dc; }
 .cinema-page .choice-list button:not(.selected) { color: #3b211d; }
 .cinema-page::before { content: ''; position: fixed; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(12,8,6,.5), rgba(12,8,6,.7)); pointer-events: none; }

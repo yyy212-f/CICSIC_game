@@ -10,10 +10,10 @@
         <button v-for="poi in visiblePois" :key="poi.id" class="map-pin" :class="{ done: poi.done, target: poi.id === missionTarget?.id, locked: poi.locked }" :style="{ left: `${poi.x}%`, top: `${poi.y}%` }" @click.stop="moveTo(poi)">
           <b>{{ poi.locked ? '🔒' : poi.icon }}</b><span>{{ poi.label }}</span><em v-if="poi.place" class="pin-place">{{ poi.place }}</em>
         </button>
-        <div class="eagle-marker" :style="{ left: `${eagle.x}%`, top: `${eagle.y}%` }"><img class="eagle-icon" src="/assets/eagle.png" alt="情报鹰" /><span>情报鹰</span></div>
+        <div class="eagle-marker" :style="{ left: `${eagle.x}%`, top: `${eagle.y}%` }"><img class="eagle-icon" src="/assets/eagle.webp" alt="情报鹰" /><span>情报鹰</span></div>
         <div v-if="notice" class="map-toast" role="status">{{ notice }}</div>
         <aside v-if="nearbyPoi" class="poi-arrival"><strong>{{ nearbyPoi.label }}</strong><span>{{ nearbyPoi.description }}</span><button class="primary" @click.stop="enterPoi(nearbyPoi)">进入</button></aside>
-        <div class="map-legend"><span><img class="legend-eagle" src="/assets/eagle.png" alt="" /> 点击地图或使用 WASD / 方向键移动</span><span v-if="mode === 'mission'">当前目标：{{ missionTarget?.label ?? '全部任务完成' }}</span></div>
+        <div class="map-legend"><span><img class="legend-eagle" src="/assets/eagle.webp" alt="" /> 点击地图或使用 WASD / 方向键移动</span><span v-if="mode === 'mission'">当前目标：{{ missionTarget?.label ?? '全部任务完成' }}</span></div>
       </div>
     </section>
   </main>
@@ -48,7 +48,7 @@ function showNotice(message: string) {
   noticeTimer = window.setTimeout(() => { notice.value = '' }, 2400)
 }
 
-// 坐标严格对齐 map_1.jpg（1029×681）上的地标/红点，底图按 100% 铺满，坐标即图片百分比
+// 坐标严格对齐 map_1.webp（1029×681）上的地标/红点，底图按 100% 铺满，坐标即图片百分比
 // 方位按罗盘（上北下南）：北=沙滩红楼 西南=卢沟桥 东=塘沽南下 中=长沙报名处 东南=服务团开拔
 // 地图按“章”聚合：序幕与第一至第四回同属第一章，只保留一个节点
 interface ChapterGroup { id: string; title: string; chapters: string[]; x: number; y: number; place: string }
