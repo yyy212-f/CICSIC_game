@@ -70,20 +70,62 @@
         },
         {
           "id": "c7_s1_a",
+          "type": "dialogue",
+          "content": "（看了你一会儿，点头）这句话，我原样报上去。",
+          "nextNodeId": "c7_s1_a_1",
+          "speaker": "王石坚",
+          "figure": {
+            "id": "wang_shijian",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s1_a_1",
           "type": "narration",
-          "content": "王石坚看了你一会儿，点头：“这句话，我原样报上去。”\n他从柜台底下摸出一包烟递给你，像普通的买卖人一样，把你送到门口。",
+          "content": "他从柜台底下摸出一包烟递给你，像普通的买卖人一样，把你送到门口。",
+          "figure": {
+            "id": "wang_shijian",
+            "position": "center"
+          },
           "nextNodeId": "c7_s1_end"
         },
         {
           "id": "c7_s1_b",
-          "type": "narration",
-          "content": "王石坚摇头：“现在撤，等于告诉胡宗南，他身边有鬼。你走了，这条线就断了。”\n你沉默了一会儿，说：“我明白了。”",
+          "type": "dialogue",
+          "content": "（摇头）现在撤，等于告诉胡宗南，他身边有鬼。你走了，这条线就断了。",
+          "nextNodeId": "c7_s1_b_1",
+          "speaker": "王石坚",
+          "figure": {
+            "id": "wang_shijian",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s1_b_1",
+          "type": "dialogue",
+          "content": "（沉默了一会儿）我明白了。",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          },
           "nextNodeId": "c7_s1_end"
         },
         {
           "id": "c7_s1_c",
+          "type": "dialogue",
+          "content": "（声音压得很低）所以你要比从前更稳。胜利的时候，人最容易松劲，也最容易露破绽。",
+          "nextNodeId": "c7_s1_c_1",
+          "speaker": "王石坚",
+          "figure": {
+            "id": "wang_shijian",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s1_c_1",
           "type": "narration",
-          "content": "王石坚说：“所以你要比从前更稳。胜利的时候，人最容易松劲，也最容易露破绽。”\n你点头。街上的鞭炮还在响，你的手心却是凉的。",
+          "content": "你点头。街上的鞭炮还在响，你的手心却是凉的。",
           "nextNodeId": "c7_s1_end"
         },
         {
@@ -100,7 +142,28 @@
         {
           "id": "c7_s1_promote",
           "type": "narration",
-          "content": "【1946年·西安】抗战胜利后的第一个春天，胡宗南又给你升了一级——上校。\n授衔那天他没多说什么，只在你肩上拍了一下：“往后的事，比打仗难。”\n你穿着新制的呢子军服站在镜子前，忽然想起1937年那个穿长衫的自己。",
+          "content": "【1946年·西安】抗战胜利后的第一个春天，胡宗南又给你升了一级——上校。授衔那天他没多说什么，只在你肩上拍了一下：",
+          "nextNodeId": "c7_s1_promote_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s1_promote_1",
+          "type": "dialogue",
+          "content": "（在你肩上拍了一下）往后的事，比打仗难。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c7_s1_promote_2"
+        },
+        {
+          "id": "c7_s1_promote_2",
+          "type": "narration",
+          "content": "你穿着新制的呢子军服站在镜子前，忽然想起1937年那个穿长衫的自己。",
           "nextNodeId": "c7_s2_intro"
         }
       ]
@@ -395,8 +458,12 @@
         {
           "id": "c7_s4_intro",
           "type": "narration",
-          "content": "【1947年3月19日·延安】胡宗南的部队进入延安。城中空无一人，窑洞的门都开着，锅灶是冷的，井台上连一只桶都没留下。\n胡宗南站在城头，神色复杂。他期待已久的“胜利”，只是一座空城。",
-          "nextNodeId": "c7_s4_mono"
+          "content": "【1947年3月19日·延安】胡宗南的部队进入延安。城中空无一人，窑洞的门都开着，锅灶是冷的，井台上连一只桶都没留下。胡宗南站在城头，神色复杂。他期待已久的“胜利”，只是一座空城。",
+          "nextNodeId": "c7_s4_mono",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
         },
         {
           "id": "c7_s4_mono",
@@ -470,19 +537,88 @@
         {
           "id": "c7_s4_a",
           "type": "narration",
-          "content": "你没有说话。胡宗南在城头站了很久，风把他的大衣下摆吹得啪啪响。\n下山时，他只说了一句：“进城吧。”",
+          "content": "你没有说话。胡宗南在城头站了很久，风把他的大衣下摆吹得啪啪响。下山时，他只说了一句：",
+          "nextNodeId": "c7_s4_a_1"
+        },
+        {
+          "id": "c7_s4_a_1",
+          "type": "dialogue",
+          "content": "（走在前面，头也不回）进城吧。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c7_s4_end"
         },
         {
           "id": "c7_s4_b",
+          "type": "dialogue",
+          "content": "（站在城头，声音不高）先生，这是一座空城。",
+          "nextNodeId": "c7_s4_b_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s4_b_1",
           "type": "narration",
-          "content": "你说：“先生，这是一座空城。”\n胡宗南转过头看你，目光很冷。过了几秒，他忽然笑了一下：“我知道。”\n那两个字，比发火更重。",
+          "content": "胡宗南转过头看你，目光很冷。过了几秒，他忽然笑了一下：",
+          "nextNodeId": "c7_s4_b_2",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s4_b_2",
+          "type": "dialogue",
+          "content": "（笑了一下，眼神没跟着笑）我知道。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c7_s4_b_3"
+        },
+        {
+          "id": "c7_s4_b_3",
+          "type": "narration",
+          "content": "那两个字，比发火更重。",
           "nextNodeId": "c7_s4_end"
         },
         {
           "id": "c7_s4_c",
+          "type": "dialogue",
+          "content": "（望着空荡荡的街）城是空的，人心不是。得民心者得天下。",
+          "nextNodeId": "c7_s4_c_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s4_c_1",
           "type": "narration",
-          "content": "你说：“城是空的，人心不是。得民心者得天下。”\n胡宗南没有接话，只是看着远处的山。很久之后，他说：“你这话，不该在这个地方说。”",
+          "content": "胡宗南没有接话，只是看着远处的山。很久之后，他说：",
+          "nextNodeId": "c7_s4_c_2",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c7_s4_c_2",
+          "type": "dialogue",
+          "content": "（望着远处的山，很久才开口）你这话，不该在这个地方说。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c7_s4_end"
         },
         {

@@ -15,7 +15,28 @@
         {
           "id": "c6_s1_review",
           "type": "narration",
-          "content": "第二天，他检阅第28师。雪地里，队伍站得笔直。胡宗南走到队前，忽然提高声音：“现在，我们要准备轰轰烈烈动！”\n台下齐声应和。你站在侧后方，把这句话记在心里。",
+          "content": "第二天，他检阅第28师。雪地里，队伍站得笔直。胡宗南走到队前，忽然提高声音：",
+          "nextNodeId": "c6_s1_review_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s1_review_1",
+          "type": "dialogue",
+          "content": "（站在队列前，声音提得很高）现在，我们要准备轰轰烈烈动！",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s1_review_2"
+        },
+        {
+          "id": "c6_s1_review_2",
+          "type": "narration",
+          "content": "台下齐声应和。你站在侧后方，把这句话记在心里。",
           "nextNodeId": "c6_s1_hu"
         },
         {
@@ -98,8 +119,34 @@
         },
         {
           "id": "c6_s1_a",
+          "type": "dialogue",
+          "content": "（立正，把话说得很稳）学生看，是‘准备’，不是‘动’。现在打陕北，政治上没有出路；人民的问题不解决，经济、粮食都不够，什么也做不成。先生是要让部队先把架势摆出来。",
+          "nextNodeId": "c6_s1_a_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s1_a_1",
           "type": "narration",
-          "content": "你说：“学生看，是‘准备’，不是‘动’。现在打陕北，政治上没有出路；人民的问题不解决，经济、粮食都不够，什么也做不成。先生是要让部队先把架势摆出来。”\n胡宗南沉默了一会儿，忽然笑了：“你倒看得透。”",
+          "content": "胡宗南沉默了一会儿，忽然笑了：",
+          "nextNodeId": "c6_s1_a_2",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s1_a_2",
+          "type": "dialogue",
+          "content": "（沉默了一会儿，忽然笑了）你倒看得透。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c6_s1_a_end"
         },
         {
@@ -122,7 +169,24 @@
         {
           "id": "c6_s1_b",
           "type": "narration",
-          "content": "你说马上就要打。胡宗南摇了摇头，语气里有一点失望：“打？拿什么打？政治上没有出路，粮食不够，人民的问题没解决——现在还不能动。”\n他靠回椅背，闭了眼。你知道自己答错了，但也听清了真正的答案。",
+          "content": "你说马上就要打。胡宗南摇了摇头，语气里有一点失望：",
+          "nextNodeId": "c6_s1_b_1"
+        },
+        {
+          "id": "c6_s1_b_1",
+          "type": "dialogue",
+          "content": "（摇头）打？拿什么打？政治上没有出路，粮食不够，人民的问题没解决——现在还不能动。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s1_b_2"
+        },
+        {
+          "id": "c6_s1_b_2",
+          "type": "narration",
+          "content": "他靠回椅背，闭了眼。你知道自己答错了，但也听清了真正的答案。",
           "nextNodeId": "c6_s1_b_end"
         },
         {
@@ -264,7 +328,24 @@
         {
           "id": "c6_s2_b",
           "type": "narration",
-          "content": "你安排卫士分两班，自己守上半夜。下半夜实在撑不住，靠在门框上打了个盹。胡宗南早起时看见，拍了拍你的肩：“年轻人，觉多。”\n回西安后，他还是给你记了一功。",
+          "content": "你安排卫士分两班，自己守上半夜。下半夜实在撑不住，靠在门框上打了个盹。胡宗南早起时看见，拍了拍你的肩：",
+          "nextNodeId": "c6_s2_b_1"
+        },
+        {
+          "id": "c6_s2_b_1",
+          "type": "dialogue",
+          "content": "（拍了拍你的肩，笑了一下）年轻人，觉多。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s2_b_2"
+        },
+        {
+          "id": "c6_s2_b_2",
+          "type": "narration",
+          "content": "回西安后，他还是给你记了一功。",
           "nextNodeId": "c6_s2_end"
         },
         {
@@ -404,7 +485,22 @@
         {
           "id": "c6_s4_intro",
           "type": "narration",
-          "content": "【西安·军营】蒋纬国此时任上尉连长。他查夜时发现四个班长聚赌，按蒋介石的禁令，就地枪毙一人。\n消息传到胡宗南那里，胡宗南把你叫去：“你去看看，怎么收场。”",
+          "content": "【西安·军营】蒋纬国此时任上尉连长。他查夜时发现四个班长聚赌，按蒋介石的禁令，就地枪毙一人。消息传到胡宗南那里，胡宗南把你叫去：",
+          "nextNodeId": "c6_s4_intro_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s4_intro_1",
+          "type": "dialogue",
+          "content": "（把电报往桌上一推）你去看看，怎么收场。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c6_s4_choice"
         },
         {
@@ -630,7 +726,34 @@
         {
           "id": "c6_s5_result",
           "type": "narration",
-          "content": "【中央决策】毛泽东采取“大泄密”策略——公开揭露国民党进攻计划，发动国内外舆论攻势。\n蒋介石被迫下令取消进攻。胡宗南在作战室里摔了杯子：“是谁泄的密？”\n调查持续了很久，没有结果。",
+          "content": "【中央决策】毛泽东采取“大泄密”策略——公开揭露国民党进攻计划，发动国内外舆论攻势。蒋介石被迫下令取消进攻。",
+          "nextNodeId": "c6_s5_result_1"
+        },
+        {
+          "id": "c6_s5_result_1",
+          "type": "narration",
+          "content": "消息传回西安，胡宗南在作战室里摔了杯子：",
+          "nextNodeId": "c6_s5_result_2",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s5_result_2",
+          "type": "dialogue",
+          "content": "（把杯子摔在地上）是谁泄的密？",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s5_result_3"
+        },
+        {
+          "id": "c6_s5_result_3",
+          "type": "narration",
+          "content": "调查持续了很久，没有结果。",
           "nextNodeId": "c6_s5_result2"
         },
         {
@@ -664,7 +787,33 @@
         {
           "id": "c6_s6_intro",
           "type": "narration",
-          "content": "几天后，朱德的电报送到。你把电报递给胡宗南。他看了两遍，又让你念了一遍。\n他皱起眉头，说：“这一手，厉害。”然后提出两个问题：“是谁泄的密？这一仗，打不打？”",
+          "content": "几天后，朱德的电报送到。你把电报递给胡宗南。他看了两遍，又让你念了一遍。他皱起眉头，说：",
+          "nextNodeId": "c6_s6_intro_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s6_intro_1",
+          "type": "dialogue",
+          "content": "（皱着眉，把电报翻过来）这一手，厉害。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s6_intro_2"
+        },
+        {
+          "id": "c6_s6_intro_2",
+          "type": "dialogue",
+          "content": "（抬眼看你）是谁泄的密？这一仗，打不打？",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c6_s6_choice"
         },
         {
@@ -736,8 +885,34 @@
         },
         {
           "id": "c6_s6_a",
+          "type": "dialogue",
+          "content": "（站直了，语气不急）朱德把电报公开，不是给先生看的，是给全国、给洋人看的。计划一旦见光，就打不成了。这不是泄密，是阳谋。",
+          "nextNodeId": "c6_s6_a_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s6_a_1",
           "type": "narration",
-          "content": "你说：“朱德把电报公开，不是给先生看的，是给全国、给洋人看的。计划一旦见光，就打不成了。这不是泄密，是阳谋。”\n胡宗南沉默半晌，把电报折起来：“阳谋……说得对。”",
+          "content": "胡宗南沉默半晌，把电报折起来：",
+          "nextNodeId": "c6_s6_a_2",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s6_a_2",
+          "type": "dialogue",
+          "content": "（把电报折起来，慢慢点头）阳谋……说得对。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c6_s6_end"
         },
         {
@@ -749,8 +924,33 @@
         {
           "id": "c6_s6_c",
           "type": "narration",
-          "content": "你没有说话。胡宗南在屋里走了几圈，最后自己停下：“不打了。打下去，政治上更被动。”\n他看了你一眼，似乎想说什么，终究没说。",
-          "nextNodeId": "c6_s6_end"
+          "content": "你没有说话。胡宗南在屋里走了几圈，最后自己停下：",
+          "nextNodeId": "c6_s6_c_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s6_c_1",
+          "type": "dialogue",
+          "content": "（停下脚步，背对着你）不打了。打下去，政治上更被动。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s6_c_2"
+        },
+        {
+          "id": "c6_s6_c_2",
+          "type": "narration",
+          "content": "他看了你一眼，似乎想说什么，终究没说。",
+          "nextNodeId": "c6_s6_end",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
         },
         {
           "id": "c6_s6_d",
@@ -767,7 +967,45 @@
         {
           "id": "c6_s6_promote",
           "type": "narration",
-          "content": "【1944年·西安小雁塔】闪击延安的风波过去一年，胡宗南把你叫进办公室，桌上摊着一份晋升令。\n“跟着我六年了。”他签下名字，“从今天起，你是中校。”\n你立正敬礼。出门时走廊上的光很白，没有人再问你从哪里来。",
+          "content": "【1944年·西安小雁塔】闪击延安的风波过去一年，胡宗南把你叫进办公室，桌上摊着一份晋升令。",
+          "nextNodeId": "c6_s6_promote_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c6_s6_promote_1",
+          "type": "dialogue",
+          "content": "（提起笔，头也不抬）跟着我六年了。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s6_promote_2"
+        },
+        {
+          "id": "c6_s6_promote_2",
+          "type": "narration",
+          "content": "他签下名字。",
+          "nextNodeId": "c6_s6_promote_3"
+        },
+        {
+          "id": "c6_s6_promote_3",
+          "type": "dialogue",
+          "content": "（把晋升令推到你面前）从今天起，你是中校。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c6_s6_promote_4"
+        },
+        {
+          "id": "c6_s6_promote_4",
+          "type": "narration",
+          "content": "你立正敬礼。出门时走廊上的光很白，没有人再问你从哪里来。",
           "nextNodeId": "c6_s7_settle"
         }
       ]

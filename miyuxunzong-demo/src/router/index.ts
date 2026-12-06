@@ -1,6 +1,7 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import { useGameStore } from '../stores/gameStore'
 import { ensureSaveLoaded } from '../engine/bootstrap'
+import { playTrack, trackForRoute } from '../audio/bgm'
 import manifest from '../data/scripts/tempered_1937/manifest.json'
 
 // 判断某章节是否已解锁（前面的章节都完成了）
@@ -45,6 +46,11 @@ router.beforeEach(async (to) => {
   } catch {
     return true
   }
+})
+
+// 页面切换时切换配乐；同一首曲子在相邻页面之间保持连续，不会重头播放
+router.afterEach((to) => {
+  playTrack(trackForRoute(to.name as string | undefined))
 })
 
 export default router

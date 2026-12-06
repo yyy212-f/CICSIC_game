@@ -37,18 +37,31 @@
     <router-view v-slot="{ Component }">
       <transition name="page" mode="out-in"><component :is="Component" /></transition>
     </router-view>
+
+    <!-- 配乐开关：所有页面常驻，关闭状态记进本地存档 -->
+    <button
+      v-if="bgmEnabled"
+      class="bgm-toggle"
+      :class="{ off: muted }"
+      :title="muted ? '开启配乐' : '关闭配乐'"
+      aria-label="配乐开关"
+      @click="toggleMute"
+    ><span class="bgm-note">♪</span></button>
   </div>
 </template>
 
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
 import { ensureSaveLoaded } from './engine/bootstrap'
+import { bgmEnabled, muted, toggleMute, unlockAudio } from './audio/bgm'
 import WatermarkOverlay from './components/WatermarkOverlay.vue'
 
 const showSplash = ref(true)
 
 function enterGame() {
   showSplash.value = false
+  // 这是一次真实的用户手势，用它解除浏览器对自动播放的限制
+  unlockAudio()
 }
 
 onMounted(() => { void ensureSaveLoaded() })

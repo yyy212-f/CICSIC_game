@@ -64,9 +64,10 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 @keyframes eagle-float { 50% { margin-top: -6px; } }
 @keyframes arrival-in { from { opacity: 0; transform: translate(-50%, -46%); } to { opacity: 1; transform: translate(-50%, -50%); } }
 .narrative { display: grid; min-height: 100vh; grid-template-columns: minmax(0, 1fr) minmax(340px, 34vw); background: #ead1c1; }
-.scene { position: relative; display: grid; place-items: center; min-height: 0; padding: 72px 40px 40px; background: #c8896d var(--scene-bg) center/cover no-repeat; }
+.scene { position: relative; display: grid; place-items: center; min-height: 0; padding: 72px 40px 40px; overflow: hidden; background: #c8896d var(--scene-bg) center/cover no-repeat; }
 .scene-shade { position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, rgba(7,13,14,.18), rgba(7,13,14,.48)); pointer-events: none; }
-.scene-figure { position: absolute; bottom: 0; z-index: 1; max-width: min(48vw, 400px); max-height: 76%; width: auto; height: auto; object-fit: contain; pointer-events: none; }
+/* 立绘统一放大并把底边压到画面外：视觉上永远贴着底边，不会在人物脚下露出空白 */
+.scene-figure { position: absolute; bottom: -8%; z-index: 1; max-width: min(56vw, 470px); max-height: 94%; width: auto; height: auto; object-fit: contain; pointer-events: none; }
 .scene-figure--left { left: 8%; }
 .scene-figure--center { left: 50%; transform: translateX(-50%); }
 .scene-figure--right { right: 8%; }
@@ -332,3 +333,20 @@ input { min-height: 38px; padding: 8px 12px; border: 1px solid #b66a58; border-r
 .quiz-meta span { padding: 2px 9px; border: 1px solid #e4b5a0; border-radius: 999px; }
 .cinema-page .choice-list button strong { margin-right: 7px; font-weight: 600; }
 .quiz-submit { margin-top: 12px; }
+
+/* 配乐开关：左下角常驻，浅色纸面与深色场景都清晰可见 */
+.bgm-toggle {
+  position: fixed; bottom: 18px; left: 18px; z-index: 60;
+  width: 42px; height: 42px; padding: 0; border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(246, 235, 222, .93); border: 1px solid rgba(91, 36, 29, .3);
+  color: #6b3a2a; cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+.bgm-toggle:hover { background: #fff7ec; transform: scale(1.06); }
+.bgm-toggle .bgm-note { font-size: 18px; line-height: 1; }
+.bgm-toggle.off .bgm-note { opacity: .5; }
+.bgm-toggle.off::after {
+  content: ''; position: absolute; width: 23px; height: 1.5px;
+  background: currentColor; transform: rotate(-45deg); border-radius: 1px;
+}

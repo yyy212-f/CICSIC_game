@@ -150,7 +150,14 @@
         {
           "id": "c5_s2_gun",
           "type": "narration",
-          "content": "“砰！”\n子弹从你耳边擦过，钉进身后的幕布。台下炸了锅，女人尖叫，孩子哭，几个兵扑上去把开枪的人按倒。那士兵还在挣，红着眼吼：“他杀我娘！他杀我娘！”",
+          "content": "“砰！”\n子弹从你耳边擦过，钉进身后的幕布。台下炸了锅，女人尖叫，孩子哭，几个兵扑上去把开枪的人按倒。",
+          "nextNodeId": "c5_s2_gun_1"
+        },
+        {
+          "id": "c5_s2_gun_1",
+          "type": "dialogue",
+          "content": "（被按在地上，还在挣扎，红着眼吼）他杀我娘！他杀我娘！",
+          "speaker": "士兵",
           "nextNodeId": "c5_s2_choice"
         },
         {
@@ -227,25 +234,102 @@
         {
           "id": "c5_s2_a",
           "type": "narration",
-          "content": "你没有下台。你转身面对台下，用戏里的嗓子喊：“他杀你娘，我杀你爹——可你我都是中国人！枪口该朝谁，你比我清楚！”\n台下静了一瞬。那个被按住的士兵慢慢松了手，蹲在地上，抱着头哭起来。",
+          "content": "你没有下台。你转身面对台下，用戏里的嗓子喊：",
+          "nextNodeId": "c5_s2_a_1"
+        },
+        {
+          "id": "c5_s2_a_1",
+          "type": "dialogue",
+          "content": "（穿着戏装站在台口，声音压过全场的嘈杂）他杀你娘，我杀你爹——可你我都是中国人！枪口该朝谁，你比我清楚！",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s2_a_2"
+        },
+        {
+          "id": "c5_s2_a_2",
+          "type": "narration",
+          "content": "台下静了一瞬。那个被按住的士兵慢慢松了手，蹲在地上，抱着头哭起来。",
           "nextNodeId": "c5_s2_a_end"
         },
         {
           "id": "c5_s2_a_end",
           "type": "narration",
-          "content": "演出结束后，李芳兰在后台看了你很久，什么也没说。杨尔瑛在册子上写了两笔，又划掉一笔。当晚，胡宗南的随从送来一句话：“戏演得不错。”",
+          "content": "演出结束后，李芳兰在后台看了你很久，什么也没说。杨尔瑛在册子上写了两笔，又划掉一笔。当晚，胡宗南的随从到了后台门口。",
+          "nextNodeId": "c5_s2_a_end_1",
+          "figure": {
+            "id": "li_fanglan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s2_a_end_1",
+          "type": "dialogue",
+          "content": "（站在门口没有进来，把话递到）戏演得不错。",
+          "speaker": "随从",
+          "nextNodeId": "c5_s2_a_end_2"
+        },
+        {
+          "id": "c5_s2_a_end_2",
+          "type": "narration",
+          "content": "传完话，他就走了。",
           "nextNodeId": "c5_s3_intro"
         },
         {
           "id": "c5_s2_b",
           "type": "narration",
-          "content": "你跳下台，拨开人群，蹲到那士兵面前。他的手还在抖，枪已被缴了。你说：“你娘要是看见你打自己人，得骂你。”他抬起头，眼泪混着土，糊了一脸。",
+          "content": "你跳下台，拨开人群，蹲到那士兵面前。他的手还在抖，枪已被缴了。你说：",
+          "nextNodeId": "c5_s2_b_1"
+        },
+        {
+          "id": "c5_s2_b_1",
+          "type": "dialogue",
+          "content": "（蹲下去，与他平视，声音放得很轻）你娘要是看见你打自己人，得骂你。",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s2_b_2"
+        },
+        {
+          "id": "c5_s2_b_2",
+          "type": "narration",
+          "content": "他抬起头，眼泪混着土，糊了一脸。",
           "nextNodeId": "c5_s3_intro"
         },
         {
           "id": "c5_s2_c",
           "type": "narration",
-          "content": "你退到幕布后，听见军警的哨子、团员的劝解、百姓的议论。有人问：“台上那个呢？”你听见李芳兰说：“吓着了，先让他缓缓。”",
+          "content": "你退到幕布后，听见军警的哨子、团员的劝解、百姓的议论。",
+          "nextNodeId": "c5_s2_c_1",
+          "figure": {
+            "id": "li_fanglan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s2_c_1",
+          "type": "dialogue",
+          "content": "（在人堆里张望）台上那个呢？",
+          "speaker": "团员甲",
+          "figure": {
+            "id": "service_npc_a",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s2_c_2"
+        },
+        {
+          "id": "c5_s2_c_2",
+          "type": "dialogue",
+          "content": "（挡在幕布前，语气淡淡的）吓着了，先让他缓缓。",
+          "speaker": "李芳兰",
+          "figure": {
+            "id": "li_fanglan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s3_intro"
         },
         {
@@ -353,25 +437,84 @@
         {
           "id": "c5_s3_a_end",
           "type": "narration",
-          "content": "回驻地的路上，李芳兰忽然说：“你讲得比洪副团长好。”她顿了顿，又补一句，“好得让我有点意外。”",
+          "content": "回驻地的路上，李芳兰走在你侧后方。",
+          "nextNodeId": "c5_s3_a_end_1"
+        },
+        {
+          "id": "c5_s3_a_end_1",
+          "type": "dialogue",
+          "content": "（走着走着忽然开口，眼睛看着前面）你讲得比洪副团长好。",
+          "speaker": "李芳兰",
+          "figure": {
+            "id": "li_fanglan",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s3_a_end_2"
+        },
+        {
+          "id": "c5_s3_a_end_2",
+          "type": "dialogue",
+          "content": "（顿了顿，偏头看你一眼）好得让我有点意外。",
+          "speaker": "李芳兰",
+          "figure": {
+            "id": "li_fanglan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s4_intro"
         },
         {
           "id": "c5_s3_b",
           "type": "narration",
-          "content": "你讲民众动员，讲保甲、讲互助、讲把散沙拧成绳。台下掌声很热，杨尔瑛的笔却停了一下。散场后他笑着问：“这些，是你在清华学的？”",
+          "content": "你讲民众动员，讲保甲、讲互助、讲把散沙拧成绳。台下掌声很热，杨尔瑛的笔却停了一下。",
+          "nextNodeId": "c5_s3_b_1",
+          "figure": {
+            "id": "yang_erying",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s3_b_1",
+          "type": "dialogue",
+          "content": "（合上册子，笑着走过来）这些，是你在清华学的？",
+          "speaker": "杨尔瑛",
+          "figure": {
+            "id": "yang_erying",
+            "position": "center"
+          },
           "nextNodeId": "c5_s4_intro"
         },
         {
           "id": "c5_s3_c",
           "type": "narration",
-          "content": "你讲陕西的旱、讲粮价、讲前线士兵的草鞋。没有口号，台下却有人抹眼睛。李芳兰在散场时说：“你倒像个做地方工作的。”",
+          "content": "你讲陕西的旱、讲粮价、讲前线士兵的草鞋。没有口号，台下却有人抹眼睛。",
+          "nextNodeId": "c5_s3_c_1"
+        },
+        {
+          "id": "c5_s3_c_1",
+          "type": "dialogue",
+          "content": "（散场时站在门口，抱着胳膊）你倒像个做地方工作的。",
+          "speaker": "李芳兰",
+          "figure": {
+            "id": "li_fanglan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s4_intro"
         },
         {
           "id": "c5_s3_d",
           "type": "narration",
-          "content": "你把总理遗嘱一字不差地背完，台下礼节性地鼓掌。杨尔瑛合上册子，笑意淡了些：“稳是稳，就是太稳了。”",
+          "content": "你把总理遗嘱一字不差地背完，台下礼节性地鼓掌。",
+          "nextNodeId": "c5_s3_d_1"
+        },
+        {
+          "id": "c5_s3_d_1",
+          "type": "dialogue",
+          "content": "（合上册子，笑意淡了些）稳是稳，就是太稳了。",
+          "speaker": "杨尔瑛",
+          "figure": {
+            "id": "yang_erying",
+            "position": "center"
+          },
           "nextNodeId": "c5_s4_intro"
         }
       ]
@@ -383,7 +526,28 @@
         {
           "id": "c5_s4_intro",
           "type": "narration",
-          "content": "【1938年5月】胡宗南到凤翔，分别找服务团成员谈话。对许焕国说，你将来到西安，做政治训练。对池际尚说：“你很好，希望你做川岛芳子。”——这是要安排她当军统特务。",
+          "content": "【1938年5月】胡宗南到凤翔，分别找服务团成员谈话。对许焕国说，你将来到西安，做政治训练。轮到池际尚时，他说：",
+          "nextNodeId": "c5_s4_intro_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s4_intro_1",
+          "type": "dialogue",
+          "content": "（看着她，语气像是随口一夸）你很好，希望你做川岛芳子。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s4_intro_2"
+        },
+        {
+          "id": "c5_s4_intro_2",
+          "type": "narration",
+          "content": "——这是要安排她当军统特务。",
           "nextNodeId": "c5_s4_chi"
         },
         {
@@ -473,7 +637,22 @@
         {
           "id": "c5_s4_b",
           "type": "narration",
-          "content": "你让她先别答应，只说想继续读书。第二天你找胡宗南，说池际尚性子太直，做情报容易坏事，不如留在服务团做救护。胡宗南看了你一会儿，笑了一声：“你倒会替人打算。”",
+          "content": "你让她先别答应，只说想继续读书。第二天你找胡宗南，说池际尚性子太直，做情报容易坏事，不如留在服务团做救护。",
+          "nextNodeId": "c5_s4_b_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s4_b_1",
+          "type": "dialogue",
+          "content": "（看了你一会儿，笑了一声）你倒会替人打算。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s4_hu"
         },
         {
@@ -577,7 +756,20 @@
         {
           "id": "c5_s5_c",
           "type": "narration",
-          "content": "你不抢第一，也不掉队尾。出操站在中间，吃饭坐在角落，考核成绩不上不下。教官提起你，只说一句“还稳当”。这正是你要的。",
+          "content": "你不抢第一，也不掉队尾。出操站在中间，吃饭坐在角落，考核成绩不上不下。教官提起你，只说一句：",
+          "nextNodeId": "c5_s5_c_1"
+        },
+        {
+          "id": "c5_s5_c_1",
+          "type": "dialogue",
+          "content": "（翻了翻名册，头也没抬）还稳当。",
+          "speaker": "教官",
+          "nextNodeId": "c5_s5_c_2"
+        },
+        {
+          "id": "c5_s5_c_2",
+          "type": "narration",
+          "content": "这正是你要的。",
           "nextNodeId": "c5_s6_intro"
         }
       ]
@@ -602,7 +794,18 @@
         {
           "id": "c5_s6_letter",
           "type": "narration",
-          "content": "你接过信。姐姐的字，一笔一画，还是小时候教你写字的样子。信封上的寄信地址是“西安七贤庄7号”——八路军驻西安办事处。\n张希贤看着你：“这信，我本可以不上交。可第2科已经知道了。你打算怎么办？”",
+          "content": "你接过信。姐姐的字，一笔一画，还是小时候教你写字的样子。信封上的寄信地址是“西安七贤庄7号”——八路军驻西安办事处。",
+          "nextNodeId": "c5_s6_letter_1"
+        },
+        {
+          "id": "c5_s6_letter_1",
+          "type": "dialogue",
+          "content": "（把门掩上，声音压得很低）这信，我本可以不上交。可第2科已经知道了。你打算怎么办？",
+          "speaker": "张希贤",
+          "figure": {
+            "id": "zhang_xixian",
+            "position": "center"
+          },
           "nextNodeId": "c5_s6_choice"
         },
         {
@@ -683,8 +886,29 @@
         {
           "id": "c5_s6_a",
           "type": "narration",
-          "content": "你在七贤庄见到姐姐。她瘦了，眼睛还是亮的。你劝了整整一夜，从母亲的眼泪讲到西安城里的特务。天亮时，她终于点头。\n你回到王曲，径直去见胡宗南，把信放在他桌上：“我姐姐不懂事，我已经劝住了。请先生处置。”胡宗南看了你很久，提起笔，下手令让姐姐到战干4团受训。",
-          "nextNodeId": "c5_s6_after"
+          "content": "你在七贤庄见到姐姐。她瘦了，眼睛还是亮的。你劝了整整一夜，从母亲的眼泪讲到西安城里的特务。天亮时，她终于点头。你回到王曲，径直去见胡宗南，把信放在他桌上：",
+          "nextNodeId": "c5_s6_a_1"
+        },
+        {
+          "id": "c5_s6_a_1",
+          "type": "dialogue",
+          "content": "（把信推过去，站得笔直）我姐姐不懂事，我已经劝住了。请先生处置。",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s6_a_2"
+        },
+        {
+          "id": "c5_s6_a_2",
+          "type": "narration",
+          "content": "胡宗南看了你很久，提起笔，下手令让姐姐到战干4团受训。",
+          "nextNodeId": "c5_s6_after",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
         },
         {
           "id": "c5_s6_b",
@@ -695,13 +919,41 @@
         {
           "id": "c5_s6_c",
           "type": "narration",
-          "content": "你把姐姐的行程原原本本报告给胡宗南。胡宗南满意地点头，当场下令把人截下。姐姐被带走时回头看了你一眼，那一眼你记了很多年。\n胡宗南拍着你的肩说：“大义灭亲，难得。”",
+          "content": "你把姐姐的行程原原本本报告给胡宗南。胡宗南满意地点头，当场下令把人截下。姐姐被带走时回头看了你一眼，那一眼你记了很多年。",
+          "nextNodeId": "c5_s6_c_1"
+        },
+        {
+          "id": "c5_s6_c_1",
+          "type": "dialogue",
+          "content": "（拍着你的肩）大义灭亲，难得。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s6_after"
         },
         {
           "id": "c5_s6_d",
           "type": "narration",
-          "content": "你连夜把信送到联络点。三天后，姐姐在西安城外被一辆马车接走，从此没有消息。\n你回到王曲，张希贤只问了一句：“走了？”你点头。他把那封信的底稿扔进炉子，再没提过。",
+          "content": "你连夜把信送到联络点。三天后，姐姐在西安城外被一辆马车接走，从此没有消息。你回到王曲，张希贤只问了一句：",
+          "nextNodeId": "c5_s6_d_1"
+        },
+        {
+          "id": "c5_s6_d_1",
+          "type": "dialogue",
+          "content": "（手上还在写字，没抬头）走了？",
+          "speaker": "张希贤",
+          "figure": {
+            "id": "zhang_xixian",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s6_d_2"
+        },
+        {
+          "id": "c5_s6_d_2",
+          "type": "narration",
+          "content": "你点头。他把那封信的底稿扔进炉子，再没提过。",
           "nextNodeId": "c5_s6_check"
         },
         {
@@ -795,13 +1047,62 @@
         {
           "id": "c5_s7_a",
           "type": "narration",
-          "content": "你走到台前，没有稿子，开口就是：“终南山下，湘子河边，今天我们离开操场，明天将进入战场！”\n台下先是静，随后掌声像潮水一样涌起来。你收尾时加了一句：“遥祝我们的校长，身体健康！”胡宗南坐在台上，笑容压都压不住。",
-          "nextNodeId": "c5_s7_appoint"
+          "content": "你走到台前，没有稿子，开口就是：",
+          "nextNodeId": "c5_s7_a_1"
+        },
+        {
+          "id": "c5_s7_a_1",
+          "type": "dialogue",
+          "content": "（站在台上，环视全场）终南山下，湘子河边，今天我们离开操场，明天将进入战场！",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s7_a_2"
+        },
+        {
+          "id": "c5_s7_a_2",
+          "type": "narration",
+          "content": "台下先是静，随后掌声像潮水一样涌起来。你收尾时加了一句：",
+          "nextNodeId": "c5_s7_a_3"
+        },
+        {
+          "id": "c5_s7_a_3",
+          "type": "dialogue",
+          "content": "（声音提高，向台上座位那边一拱手）遥祝我们的校长，身体健康！",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s7_a_4"
+        },
+        {
+          "id": "c5_s7_a_4",
+          "type": "narration",
+          "content": "胡宗南坐在台上，笑容压都压不住。",
+          "nextNodeId": "c5_s7_appoint",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
         },
         {
           "id": "c5_s7_b",
           "type": "narration",
-          "content": "你讲操场的土、讲枪膛里的灰、讲夜里站岗冻僵的脚。没有一句大话，台下的兵却听得直点头。胡宗南没笑，只在散场时说了句：“像个带兵的。”",
+          "content": "你讲操场的土、讲枪膛里的灰、讲夜里站岗冻僵的脚。没有一句大话，台下的兵却听得直点头。",
+          "nextNodeId": "c5_s7_b_1"
+        },
+        {
+          "id": "c5_s7_b_1",
+          "type": "dialogue",
+          "content": "（散场时从你身边过，脚步没停）像个带兵的。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s7_appoint"
         },
         {
@@ -813,7 +1114,28 @@
         {
           "id": "c5_s7_appoint",
           "type": "narration",
-          "content": "典礼结束，胡宗南对政治部的人说：“今天，洪同讲得太好了！”\n一周后，任命下来：侍从副官兼机要秘书。你搬出了王曲的窑洞。",
+          "content": "典礼结束，胡宗南对政治部的人说：",
+          "nextNodeId": "c5_s7_appoint_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s7_appoint_1",
+          "type": "dialogue",
+          "content": "（声音不小，故意让人听见）今天，洪同讲得太好了！",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s7_appoint_2"
+        },
+        {
+          "id": "c5_s7_appoint_2",
+          "type": "narration",
+          "content": "一周后，任命下来：侍从副官兼机要秘书。你搬出了王曲的窑洞。",
           "nextNodeId": "c5_s8_intro"
         }
       ]
@@ -886,7 +1208,20 @@
         {
           "id": "c5_s8_a",
           "type": "narration",
-          "content": "你托人从凤翔捎来两斤腊羊肉，说是家乡口味，给刘科长尝尝。刘大军收了，嘴上说“客气”，此后在你门口转悠的次数，倒真少了。",
+          "content": "你托人从凤翔捎来两斤腊羊肉，说是家乡口味，给刘科长尝尝。",
+          "nextNodeId": "c5_s8_a_1"
+        },
+        {
+          "id": "c5_s8_a_1",
+          "type": "dialogue",
+          "content": "（收下东西，眼皮都没抬）客气。",
+          "speaker": "刘大军",
+          "nextNodeId": "c5_s8_a_2"
+        },
+        {
+          "id": "c5_s8_a_2",
+          "type": "narration",
+          "content": "此后在你门口转悠的次数，倒真少了。",
           "nextNodeId": "c5_s9_intro"
         },
         {
@@ -985,8 +1320,34 @@
         },
         {
           "id": "c5_s9_a",
+          "type": "dialogue",
+          "content": "（点头，把话在心里过了一遍）我明白了。保护他，就是让西北这盘棋不至于先乱。",
+          "nextNodeId": "c5_s9_a_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s9_a_1",
           "type": "narration",
-          "content": "你点头：“我明白了。保护他，就是让西北这盘棋不至于先乱。”\n吴德峰看了你一会儿，伸手在你肩上按了按：“记住这句话。以后有很多个夜晚，你会靠它撑过去。”",
+          "content": "吴德峰看了你一会儿，伸手在你肩上按了按：",
+          "figure": {
+            "id": "wu_defeng",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s9_a_2"
+        },
+        {
+          "id": "c5_s9_a_2",
+          "type": "dialogue",
+          "content": "（伸手在你肩上按了按）记住这句话。以后有很多个夜晚，你会靠它撑过去。",
+          "speaker": "吴德峰",
+          "figure": {
+            "id": "wu_defeng",
+            "position": "center"
+          },
           "nextNodeId": "c5_s9_a_end"
         },
         {
@@ -1003,8 +1364,34 @@
         },
         {
           "id": "c5_s9_b",
+          "type": "dialogue",
+          "content": "（抬起头，问得很直接）如果他真要进攻延安呢？",
+          "nextNodeId": "c5_s9_b_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s9_b_1",
           "type": "narration",
-          "content": "“如果他真要进攻延安呢？”你问。\n吴德峰沉默片刻：“那你就把消息送出来。保护他，不等于替他把刀磨快。这两件事，你得分得清。”",
+          "content": "吴德峰沉默片刻。",
+          "figure": {
+            "id": "wu_defeng",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s9_b_2"
+        },
+        {
+          "id": "c5_s9_b_2",
+          "type": "dialogue",
+          "content": "（沉默了片刻才开口）那你就把消息送出来。保护他，不等于替他把刀磨快。这两件事，你得分得清。",
+          "speaker": "吴德峰",
+          "figure": {
+            "id": "wu_defeng",
+            "position": "center"
+          },
           "nextNodeId": "c5_s9_b_end"
         },
         {
@@ -1022,7 +1409,22 @@
         {
           "id": "c5_s9_c",
           "type": "narration",
-          "content": "你没有说话。吴德峰也没有逼你，只把一杯凉茶推到你面前。临走时他说：“想不通，就先照着做。很多事，是做通了才想通的。”",
+          "content": "你没有说话。吴德峰也没有逼你，只把一杯凉茶推到你面前。临走时他说：",
+          "nextNodeId": "c5_s9_c_1",
+          "figure": {
+            "id": "wu_defeng",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s9_c_1",
+          "type": "dialogue",
+          "content": "（走到门口，回头）想不通，就先照着做。很多事，是做通了才想通的。",
+          "speaker": "吴德峰",
+          "figure": {
+            "id": "wu_defeng",
+            "position": "center"
+          },
           "nextNodeId": "c5_s9_c_end"
         },
         {
@@ -1045,7 +1447,24 @@
         {
           "id": "c5_s10_intro",
           "type": "narration",
-          "content": "【1940年·西安】有人用报纸铅字拼了一封匿名信，寄给汪震，信上只有一句话：“洪同是共产党潜伏人员。”\n第34集团军2科科长刘庆曾把信拿给你看的时候，脸上带着一种说不清的笑。",
+          "content": "【1940年·西安】有人用报纸铅字拼了一封匿名信，寄给汪震，信上只有一句话——",
+          "nextNodeId": "c5_s10_intro_1"
+        },
+        {
+          "id": "c5_s10_intro_1",
+          "type": "dialogue",
+          "content": "（报纸铅字拼成，一个字一个字剪贴上去）洪同是共产党潜伏人员。",
+          "speaker": "匿名信",
+          "nextNodeId": "c5_s10_intro_2"
+        },
+        {
+          "id": "c5_s10_intro_2",
+          "type": "narration",
+          "content": "第34集团军2科科长刘庆曾把信拿给你看的时候，脸上带着一种说不清的笑。",
+          "figure": {
+            "id": "liu_qingzeng",
+            "position": "center"
+          },
           "nextNodeId": "c5_s10_liu"
         },
         {
@@ -1120,14 +1539,72 @@
         },
         {
           "id": "c5_s10_a",
+          "type": "dialogue",
+          "content": "（把信推回去，语气不软）铅字拼的，连个手印都没有。刘科长，这种东西要是能算数，明天我也可以拼一封，告你是共产党。",
+          "nextNodeId": "c5_s10_a_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s10_a_1",
           "type": "narration",
-          "content": "你把信推回去：“铅字拼的，连个手印都没有。刘科长，这种东西要是能算数，明天我也可以拼一封，告你是共产党。”\n刘庆曾脸上的笑僵了一下，随即摆手：“玩笑，玩笑。我就是提个醒。”",
+          "content": "刘庆曾脸上的笑僵了一下，随即摆手：",
+          "figure": {
+            "id": "liu_qingzeng",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s10_a_2"
+        },
+        {
+          "id": "c5_s10_a_2",
+          "type": "dialogue",
+          "content": "（摆着手，笑意有点挂不住）玩笑，玩笑。我就是提个醒。",
+          "speaker": "刘庆曾",
+          "figure": {
+            "id": "liu_qingzeng",
+            "position": "center"
+          },
           "nextNodeId": "c5_s10_end"
         },
         {
           "id": "c5_s10_b",
+          "type": "dialogue",
+          "content": "（把椅子往前拉了拉）既然有人告，就请科里立案查。查清楚，对我对胡先生都好。",
+          "nextNodeId": "c5_s10_b_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s10_b_1",
           "type": "narration",
-          "content": "你说：“既然有人告，就请科里立案查。查清楚，对我对胡先生都好。”\n刘庆曾没料到你这么硬，反而不肯接了，连说“不必不必”。事情拖了半个月，不了了之。",
+          "content": "刘庆曾没料到你这么硬，反而不肯接了，连说：",
+          "figure": {
+            "id": "liu_qingzeng",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s10_b_2"
+        },
+        {
+          "id": "c5_s10_b_2",
+          "type": "dialogue",
+          "content": "（连连摆手）不必不必。",
+          "speaker": "刘庆曾",
+          "figure": {
+            "id": "liu_qingzeng",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s10_b_3"
+        },
+        {
+          "id": "c5_s10_b_3",
+          "type": "narration",
+          "content": "事情拖了半个月，不了了之。",
           "nextNodeId": "c5_s10_end"
         },
         {
@@ -1139,7 +1616,24 @@
         {
           "id": "c5_s10_d",
           "type": "narration",
-          "content": "你急着解释，越说越快，连自己都听出声音发虚。刘庆曾靠在椅背上，慢慢听完，才笑着说：“别紧张，我又没说是你。”\n那之后，你的名字在他桌上多留了一份。",
+          "content": "你急着解释，越说越快，连自己都听出声音发虚。刘庆曾靠在椅背上，慢慢听完，才笑着说：",
+          "nextNodeId": "c5_s10_d_1"
+        },
+        {
+          "id": "c5_s10_d_1",
+          "type": "dialogue",
+          "content": "（靠在椅背上，慢慢听完）别紧张，我又没说是你。",
+          "speaker": "刘庆曾",
+          "figure": {
+            "id": "liu_qingzeng",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s10_d_2"
+        },
+        {
+          "id": "c5_s10_d_2",
+          "type": "narration",
+          "content": "那之后，你的名字在他桌上多留了一份。",
           "nextNodeId": "c5_s10_end"
         },
         {
@@ -1237,7 +1731,28 @@
         {
           "id": "c5_s11_end",
           "type": "narration",
-          "content": "祭文念毕，山风把纸灰卷起来。胡宗南站在碑前，很久没有动。下山时，他忽然低声念了一句：“悠悠生死别经年，魂魄不曾入梦来。”\n【祭父仪式完成。胡宗南对你特别满意。】",
+          "content": "祭文念毕，山风把纸灰卷起来。胡宗南站在碑前，很久没有动。下山时，他忽然低声念了一句：",
+          "nextNodeId": "c5_s11_end_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s11_end_1",
+          "type": "dialogue",
+          "content": "（低声，像是念给自己听）悠悠生死别经年，魂魄不曾入梦来。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s11_end_2"
+        },
+        {
+          "id": "c5_s11_end_2",
+          "type": "narration",
+          "content": "【祭父仪式完成。胡宗南对你特别满意。】",
           "nextNodeId": "c5_s12_intro"
         }
       ]
@@ -1314,8 +1829,34 @@
         },
         {
           "id": "c5_s12_a",
+          "type": "dialogue",
+          "content": "（斟酌了一下措辞）学生看，关键在‘制’字。制是牵制、是防备，不是剿。眼下日本人还在，西北这盘棋，先生不会先掀桌子。",
+          "nextNodeId": "c5_s12_a_1",
+          "speaker": "你",
+          "figure": {
+            "id": "player",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s12_a_1",
           "type": "narration",
-          "content": "你说：“学生看，关键在‘制’字。制是牵制、是防备，不是剿。眼下日本人还在，西北这盘棋，先生不会先掀桌子。”\n胡宗南看了你半晌，忽然笑了：“你倒会听话听音。”",
+          "content": "胡宗南看了你半晌，忽然笑了：",
+          "nextNodeId": "c5_s12_a_2",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s12_a_2",
+          "type": "dialogue",
+          "content": "（看了你半晌，忽然笑了）你倒会听话听音。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s12_a_end"
         },
         {
@@ -1332,7 +1873,22 @@
         {
           "id": "c5_s12_b",
           "type": "narration",
-          "content": "你摇头说不敢妄测。胡宗南笑了一声，自己讲起来：东边要挡日本人，北边要防共，西边要看着苏联，内部还要压住马家军。讲完，他看了你一眼：“你啊，太谨慎。”",
+          "content": "你摇头说不敢妄测。胡宗南笑了一声，自己讲起来：东边要挡日本人，北边要防共，西边要看着苏联，内部还要压住马家军。讲完，他看了你一眼：",
+          "nextNodeId": "c5_s12_b_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s12_b_1",
+          "type": "dialogue",
+          "content": "（把茶杯搁下，看了你一眼）你啊，太谨慎。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
           "nextNodeId": "c5_s12_b_end"
         },
         {
@@ -1349,10 +1905,33 @@
         {
           "id": "c5_s12_c",
           "type": "narration",
-          "content": "你问什么时候才会真打。胡宗南没有立刻回答，端起茶杯，吹了吹浮沫：“该打的时候，自然会打。你先把机要室的事管好。”\n你听出他不想再往下说。",
+          "content": "你问什么时候才会真打。胡宗南没有立刻回答，端起茶杯，吹了吹浮沫：",
           "inventoryChanges": {
-            "add": ["mem_16char"]
+            "add": [
+              "mem_16char"
+            ]
           },
+          "nextNodeId": "c5_s12_c_1",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          }
+        },
+        {
+          "id": "c5_s12_c_1",
+          "type": "dialogue",
+          "content": "（吹了吹浮沫，语气很平）该打的时候，自然会打。你先把机要室的事管好。",
+          "speaker": "胡宗南",
+          "figure": {
+            "id": "hu_zongnan",
+            "position": "center"
+          },
+          "nextNodeId": "c5_s12_c_2"
+        },
+        {
+          "id": "c5_s12_c_2",
+          "type": "narration",
+          "content": "你听出他不想再往下说。",
           "nextNodeId": "c5_s12_check"
         },
         {
